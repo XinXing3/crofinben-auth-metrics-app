@@ -1,0 +1,203 @@
+{
+  "task_type_mapping": {
+    "classification": {
+      "standard_metrics": [
+        {
+          "standard_name": "accuracy",
+          "alias_list": [
+            "acc",
+            "accuracy",
+            "accuracy_score",
+            "top1_acc",
+            "准确率",
+            "正确率"
+          ],
+          "is_default": true
+        },
+        {
+          "standard_name": "macro_f1",
+          "alias_list": [
+            "macro_f1",
+            "macro-f1",
+            "macrof1",
+            "macro_f1_score",
+            "macro_f1@1",
+            "宏f1",
+            "宏_f1"
+          ],
+          "is_default": false
+        },
+        {
+          "standard_name": "f1",
+          "alias_list": [
+            "f1",
+            "f1_score",
+            "f1@1"
+          ],
+          "is_default": true
+        },
+        {
+          "standard_name": "missing",
+          "alias_list": [
+            "missing",
+            "missing_rate",
+            "缺失率"
+          ],
+          "is_default": false
+        }
+      ]
+    },
+    "generation": {
+      "standard_metrics": [
+        {
+          "standard_name": "rouge1",
+          "alias_list": [
+            "rouge1",
+            "rouge-1",
+            "rouge_1",
+            "rouge1_f",
+            "rouge1_f1"
+          ],
+          "is_default": false
+        },
+        {
+          "standard_name": "rouge2",
+          "alias_list": [
+            "rouge2",
+            "rouge-2",
+            "rouge_2",
+            "rouge2_f",
+            "rouge2_f1"
+          ],
+          "is_default": false
+        },
+        {
+          "standard_name": "rougel",
+          "alias_list": [
+            "rougel",
+            "rougeL",
+            "rouge-l",
+            "rouge_l",
+            "rouge_l_f",
+            "rougel_f1"
+          ],
+          "is_default": false
+        },
+        {
+          "standard_name": "bert_score_f1",
+          "alias_list": [
+            "bert",
+            "bert_f1",
+            "bert-score",
+            "bert_score",
+            "bert_score_f1",
+            "bert-f1"
+          ],
+          "is_default": false
+        },
+        {
+          "standard_name": "bleu",
+          "alias_list": [
+            "bleu",
+            "bleu-4",
+            "bleu4",
+            "bleu_4"
+          ],
+          "is_default": false
+        },
+        {
+          "standard_name": "bart_score",
+          "alias_list": [
+            "bart",
+            "bart_score",
+            "bart-score",
+            "bartScore"
+          ],
+          "is_default": false
+        }
+      ]
+    },
+    "reasoning": {
+      "standard_metrics": [
+        {
+          "standard_name": "accuracy",
+          "alias_list": [
+            "acc",
+            "accuracy",
+            "accuracy_score",
+            "准确率"
+          ],
+          "is_default": true
+        },
+        {
+          "standard_name": "exact_match",
+          "alias_list": [
+            "em",
+            "exact_match",
+            "exact-match",
+            "exact match",
+            "准确匹配"
+          ],
+          "is_default": false
+        }
+      ]
+    }
+  },
+  "global_alias": [
+    {
+      "standard_name": "accuracy",
+      "alias_list": [
+        "acc",
+        "accuracy",
+        "accuracy_score",
+        "top1_acc",
+        "准确率",
+        "正确率",
+        "Accuracy"
+      ],
+      "is_default": true
+    },
+    {
+      "standard_name": "f1",
+      "alias_list": [
+        "f1",
+        "f1_score",
+        "f1score",
+        "f1 score",
+        "f1-score"
+      ],
+      "is_default": true
+    },
+    {
+      "standard_name": "avg",
+      "alias_list": [
+        "avg",
+        "average",
+        "mean",
+        "overall",
+        "score"
+      ],
+      "is_default": true
+    },
+    {
+      "standard_name": "precision",
+      "alias_list": [
+        "precision",
+        "prec",
+        "p",
+        "精确率"
+      ],
+      "is_default": true
+    },
+    {
+      "standard_name": "recall",
+      "alias_list": [
+        "recall",
+        "rec",
+        "r",
+        "召回率"
+      ],
+      "is_default": true
+    }
+  ]
+}

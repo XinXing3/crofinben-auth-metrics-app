@@ -1,0 +1,31 @@
+services:
+  web:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    volumes:
+      - ./backend/src:/app
+    ports:
+      - "5000:5000"
+    environment:
+      - FLASK_ENV=development
+      - DATABASE_URL=mysql+pymysql://root:LSQ123456@db/crofinben
+    depends_on:
+      - db
+
+  db:
+    image: mysql:5.7
+    restart: always
+    ports:
+      - "3307:3307"
+    environment:
+      MYSQL_DATABASE: crofinben
+      MYSQL_USER: root
+      MYSQL_PASSWORD: LSQ123456
+      MYSQL_ROOT_PASSWORD: LSQ123456
+    volumes:
+      - db_data:/var/lib/mysql
+      - ./database:/docker-entrypoint-initdb.d
+
+volumes:
+  db_data:

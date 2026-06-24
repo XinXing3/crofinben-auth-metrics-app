@@ -1,0 +1,75 @@
+deepseek-v3
+(use_accelerate=True,use_fast=False,max_gen_toks=150,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 10
+|     Task      |Version| Metric | Value |   |Stderr|
+|---------------|------:|--------|------:|---|-----:|
+|flare_sm_cikmID|      1|acc     | 0.5338|±  |0.0148|
+|               |       |missing | 0.0000|±  |0.0000|
+|               |       |f1      | 0.5133|   |      |
+|               |       |macro_f1| 0.4882|   |      |
+|               |       |mcc     |-0.0039|   |      |
+
+(use_accelerate=True,use_fast=False,max_gen_toks=150,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 10
+|  Task   |Version| Metric |Value |   |Stderr|
+|---------|------:|--------|-----:|---|-----:|
+|flare_fpb|      1|acc     |0.3495|±  |0.0153|
+|         |       |missing |0.1206|±  |0.0105|
+|         |       |f1      |0.2477|   |      |
+|         |       |macro_f1|0.4295|   |      |
+|         |       |mcc     |0.2423|   |      |
+
+(use_accelerate=True,use_fast=False,max_gen_toks=150,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 10
+|         Task         |Version| Metric |Value |   |Stderr|
+|----------------------|------:|--------|-----:|---|-----:|
+|flare_IdFinReviewsSent|      1|acc     |0.2801|±  |0.0100|
+|                      |       |missing |0.0445|±  |0.0046|
+|                      |       |f1      |0.3492|   |      |
+|                      |       |macro_f1|0.2021|   |      |
+|                      |       |mcc     |0.1750|   |      |
+
+(use_accelerate=True,use_fast=False,max_gen_toks=150,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 10
+|     Task      |Version| Metric |Value |   |Stderr|
+|---------------|------:|--------|-----:|---|-----:|
+|flare_idfinsent|      1|acc     |0.4935|±  |0.0112|
+|               |       |missing |0.3385|±  |0.0106|
+|               |       |f1      |0.5547|   |      |
+|               |       |macro_f1|0.5261|   |      |
+|               |       |mcc     |0.3263|   |      |
+
+(use_accelerate=True,use_fast=False,max_gen_toks=150,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 10
+|    Task     |Version| Metric |Value |   |Stderr|
+|-------------|------:|--------|-----:|---|-----:|
+|flare_viFincl|      1|acc     |0.8650|±  |0.0076|
+|             |       |missing |0.0435|±  |0.0046|
+|             |       |f1      |0.8826|   |      |
+|             |       |macro_f1|0.8839|   |      |
+|             |       |mcc     |0.8672|   |      |
+
+(use_accelerate=True,use_fast=False,max_gen_toks=150,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 10
+|     Task     |Version| Metric |Value |   |Stderr|
+|--------------|------:|--------|-----:|---|-----:|
+|flare_sm_aclPH|      1|acc     |0.4885|±  |0.0112|
+|              |       |missing |0.0000|±  |0.0000|
+|              |       |f1      |0.4711|   |      |
+|              |       |macro_f1|0.4794|   |      |
+|              |       |mcc     |0.0253|   |      |
+
+(use_accelerate=True,use_fast=False,max_gen_toks=150,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 10
+|      Task       |Version|   Metric    | Value |   |Stderr|
+|-----------------|------:|-------------|------:|---|------|
+|flare_finURLsumId|      1|rouge1       | 0.6909|   |      |
+|                 |       |rouge2       | 0.5699|   |      |
+|                 |       |rougeL       | 0.6587|   |      |
+|                 |       |bert_score_f1| 0.6043|   |      |
+|                 |       |bart_score   |-2.1188|   |      |
+
+
+(use_accelerate=True,use_fast=False,max_gen_toks=150,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 10
+|  Task  |Version|   Metric    | Value |   |Stderr|
+|--------|------:|-------------|------:|---|------|
+|flare_na|      1|rouge1       | 0.2096|   |      |
+|        |       |rouge2       | 0.0646|   |      |
+|        |       |rougeL       | 0.2026|   |      |
+|        |       |bert_score_f1| 0.7320|   |      |
+|        |       |bart_score   |-2.7259|   |      |
+
+

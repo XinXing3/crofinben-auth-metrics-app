@@ -1,0 +1,42 @@
+{
+  "languages_before": 6,
+  "languages_after": 6,
+  "renamed": 0,
+  "merged_language_rows": 0,
+  "datasets_updated": 0,
+  "languages_removed": 0,
+  "languages": [
+    {
+      "id": 1,
+      "language_name": "English"
+    },
+    {
+      "id": 2,
+      "language_name": "Chinese"
+    },
+    {
+      "id": 3,
+      "language_name": "Indonesian"
+    },
+    {
+      "id": 4,
+      "language_name": "Malay"
+    },
+    {
+      "id": 5,
+      "language_name": "Filipino"
+    },
+    {
+      "id": 12,
+      "language_name": "Unknown"
+    }
+  ],
+  "dataset_language_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    12
+  ]
+}

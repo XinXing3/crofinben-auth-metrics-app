@@ -1,0 +1,387 @@
+LLaMa2-7B
+thex
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/Llama-2-7b-hf,tokenizer=/gemini/pretrain/Llama-2-7b-hf,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|   Task   |Version| Metric |Value |   |Stderr|
+|----------|------:|--------|-----:|---|-----:|
+|flare_thEx|      1|acc     |0.1712|±  |0.0150|
+|          |       |missing |0.0349|±  |0.0073|
+|          |       |f1      |0.0525|   |      |
+|          |       |macro_f1|0.0753|   |      |
+|          |       |mcc     |0.0112|   |      |
+finevalF
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/Llama-2-7b-hf,tokenizer=/gemini/pretrain/Llama-2-7b-hf,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|     Task     |Version| Metric |Value |   |Stderr|
+|--------------|------:|--------|-----:|---|-----:|
+|flare_finevalF|      1|acc     |0.2409|±  |0.0289|
+|              |       |missing |0.0727|±  |0.0175|
+|              |       |f1      |0.1174|   |      |
+|              |       |macro_f1|0.1210|   |      |
+|              |       |mcc     |0.0340|   |      |
+flare_idfinsent
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/Llama-2-7b-hf,tokenizer=/gemini/pretrain/Llama-2-7b-hf,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|     Task      |Version| Metric |Value |   |Stderr|
+|---------------|------:|--------|-----:|---|-----:|
+|flare_idfinsent|      1|acc     |0.4435|±  |0.0111|
+|               |       |missing |0.0050|±  |0.0016|
+|               |       |f1      |0.3974|   |      |
+|               |       |macro_f1|0.3403|   |      |
+|               |       |mcc     |0.1514|   |      |
+
+IdFincl
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/Llama-2-7b-hf,tokenizer=/gemini/pretrain/Llama-2-7b-hf,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|    Task     |Version| Metric |Value |   |Stderr|
+|-------------|------:|--------|-----:|---|-----:|
+|flare_IdFincl|      1|acc     |0.0095|±  |0.0022|
+|             |       |missing |0.9460|±  |0.0051|
+|             |       |f1      |0.0140|   |      |
+|             |       |macro_f1|0.0286|   |      |
+|             |       |mcc     |0.0249|   |      |
+IdFinReviewsSent
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/Llama-2-7b-hf,tokenizer=/gemini/pretrain/Llama-2-7b-hf,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|         Task         |Version| Metric |Value |   |Stderr|
+|----------------------|------:|--------|-----:|---|-----:|
+|flare_IdFinReviewsSent|      1|acc     |0.0260|±  |0.0036|
+|                      |       |missing |0.7879|±  |0.0091|
+|                      |       |f1      |0.0438|   |      |
+|                      |       |macro_f1|0.0412|   |      |
+|                      |       |mcc     |0.0173|   |      |
+fpb
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/Llama-2-7b-hf,tokenizer=/gemini/pretrain/Llama-2-7b-hf,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|  Task   |Version| Metric |Value |   |Stderr|
+|---------|------:|--------|-----:|---|-----:|
+|flare_fbp|      1|acc     |0.2433|±  |0.0138|
+|         |       |missing |0.3423|±  |0.0152|
+|         |       |f1      |0.1506|   |      |
+|         |       |macro_f1|0.1824|   |      |
+|         |       |mcc     |0.1111|   |      |
+fiqasa
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/Llama-2-7b-hf,tokenizer=/gemini/pretrain/Llama-2-7b-hf,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|    Task    |Version| Metric |Value |   |Stderr|
+|------------|------:|--------|-----:|---|-----:|
+|flare_fiqasa|      1|acc     |0.2704|±  |0.0292|
+|            |       |missing |0.4378|±  |0.0326|
+|            |       |f1      |0.2628|   |      |
+|            |       |macro_f1|0.2661|   |      |
+|            |       |mcc     |0.1119|   |      |
+lendingclub
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/Llama-2-7b-hf,tokenizer=/gemini/pretrain/Llama-2-7b-hf,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|        Task         |Version| Metric | Value |   |Stderr|
+|---------------------|------:|--------|------:|---|-----:|
+|flare_cra_lendingclub|      1|acc     | 0.0357|±  |0.0036|
+|                     |       |missing | 0.7755|±  |0.0080|
+|                     |       |f1      | 0.0354|   |      |
+|                     |       |macro_f1| 0.0835|   |      |
+|                     |       |mcc     |-0.0266|   |      |
+indccfraud
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/Llama-2-7b-hf,tokenizer=/gemini/pretrain/Llama-2-7b-hf,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|    Task     |Version| Metric |Value |   |Stderr|
+|-------------|------:|--------|-----:|---|-----:|
+|flare_CCFraud|      1|acc     |0.5610|±  |0.0108|
+|             |       |missing |0.0286|±  |0.0036|
+|             |       |f1      |0.6668|   |      |
+|             |       |macro_f1|0.2106|   |      |
+|             |       |mcc     |0.0809|   |      |
+Viefincl
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/Llama-2-7b-hf,tokenizer=/gemini/pretrain/Llama-2-7b-hf,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|    Task     |Version| Metric |Value |   |Stderr|
+|-------------|------:|--------|-----:|---|-----:|
+|flare_viFincl|      1|acc     |0.0650|±  |0.0055|
+|             |       |missing |0.8850|±  |0.0071|
+|             |       |f1      |0.0747|   |      |
+|             |       |macro_f1|0.0815|   |      |
+|             |       |mcc     |0.1549|   |      |
+
+craccf
+hf-causal-vllm 
+(use_accelerate=True,pretrained=/gemini/pretrain/Llama-2-7b-hf,tokenizer=/gemini/pretrain/Llama-2-7b-hf,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|    Task    |Version| Metric | Value |   |Stderr|
+|------------|------:|--------|------:|---|-----:|
+|flare_craccf|      1|acc     | 0.7793|±  |0.0087|
+|            |       |missing | 0.0000|±  |0.0000|
+|            |       |f1      | 0.8748|   |      |
+|            |       |macro_f1| 0.4380|   |      |
+|            |       |mcc     |-0.0192|   |      |
+
+Stockmovement
+stockATh
+hf-causal-vllm 
+(use_accelerate=True,pretrained=/gemini/pretrain/Llama-2-7b-hf,tokenizer=/gemini/pretrain/Llama-2-7b-hf,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|     Task     |Version| Metric |Value |   |Stderr|
+|--------------|------:|--------|-----:|---|-----:|
+|flare_stockATh|      1|acc     |0.3279|±  |0.0122|
+|              |       |missing |0.0000|±  |0.0000|
+|              |       |f1      |0.1619|   |      |
+|              |       |macro_f1|0.1646|   |      |
+|              |       |mcc     |0.0000|   |      |
+
+flare_sm_aclPH
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/llama2-7b-chat-hf,tokenizer=/gemini/pretrain/llama2-7b-chat-hf,use_fast=True,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 100
+|     Task     |Version| Metric |Value |   |Stderr|
+|--------------|------:|--------|-----:|---|-----:|
+|flare_sm_aclPH|      1|acc     |0.4539|±  |0.0148|
+|              |       |missing |0.0000|±  |0.0000|
+|              |       |f1      |0.4483|   |      |
+|              |       |macro_f1|0.4533|   |      |
+|              |       |mcc     |0.0074|   |      |
+indcikm18
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/Llama-2-7b-hf,tokenizer=/gemini/pretrain/Llama-2-7b-hf,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|     Task      |Version| Metric | Value |   |Stderr|
+|---------------|------:|--------|------:|---|-----:|
+|flare_sm_cikmID|      1|acc     | 0.5452|±  |0.0148|
+|               |       |missing | 0.0000|±  |0.0000|
+|               |       |f1      | 0.4825|   |      |
+|               |       |macro_f1| 0.4435|   |      |
+|               |       |mcc     |-0.0323|   |      |
+Vibigdata
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/Llama-2-7b-hf,tokenizer=/gemini/pretrain/Llama-2-7b-hf,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|      Task      |Version| Metric |Value |   |Stderr|
+|----------------|------:|--------|-----:|---|-----:|
+|flare_vi_bigdata|      1|acc     |0.4511|±  | 0.013|
+|                |       |missing |0.0000|±  | 0.000|
+|                |       |f1      |0.3044|   |      |
+|                |       |macro_f1|0.3336|   |      |
+|                |       |mcc     |0.0029|   |      |
+
+Australian
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/Llama-2-7b-hf,tokenizer=/gemini/pretrain/Llama-2-7b-hf,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|      Task      |Version| Metric |Value |   |Stderr|
+|----------------|------:|--------|-----:|---|-----:|
+|flare_Australian|      1|acc     |0.4737|±  |0.0435|
+|                |       |missing |0.0000|±  |0.0000|
+|                |       |f1      |0.3425|   |      |
+|                |       |macro_f1|0.3743|   |      |
+|                |       |mcc     |0.1738|   |      |
+
+ThGerman
+
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/Llama-2-7b-hf,tokenizer=/gemini/pretrain/Llama-2-7b-hf,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|     Task     |Version| Metric |Value |   |Stderr|
+|--------------|------:|--------|-----:|---|-----:|
+|flare_ThGerman|      1|acc     |0.6600|±  |0.0336|
+|              |       |missing |0.0000|±  |0.0000|
+|              |       |f1      |0.5248|   |      |
+|              |       |macro_f1|0.3976|   |      |
+|              |       |mcc     |0.0000|   |      |
+
+indfinurlsum
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain3/Llama-2-7b-hf,tokenizer=/gemini/pretrain3/Llama-2-7b-hf,max_gen_toks=200,use_fast=False,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|      Task       |Version|   Metric    | Value |   |Stderr|
+|-----------------|------:|-------------|------:|---|------|
+|flare_finURLsumId|      1|rouge1       | 0.2285|   |      |
+|                 |       |rouge2       | 0.2032|   |      |
+|                 |       |rougeL       | 0.2283|   |      |
+|                 |       |bert_score_f1| 0.5538|   |      |
+|                 |       |bart_score   |-2.8890|   |      |
+indfintextsum
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain3/Llama-2-7b-hf,tokenizer=/gemini/pretrain3/Llama-2-7b-hf,max_gen_toks=200,use_fast=False,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|       Task       |Version|   Metric    | Value |   |Stderr|
+|------------------|------:|-------------|------:|---|------|
+|flare_fintextsumId|      1|rouge1       | 0.0889|   |      |
+|                  |       |rouge2       | 0.0347|   |      |
+|                  |       |rougeL       | 0.0772|   |      |
+|                  |       |bert_score_f1| 0.5862|   |      |
+|                  |       |bart_score   |-6.1505|   |      |
+Na
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain3/Llama-2-7b-hf,tokenizer=/gemini/pretrain3/Llama-2-7b-hf,max_gen_toks=200,use_fast=False,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|  Task  |Version|   Metric    | Value |   |Stderr|
+|--------|------:|-------------|------:|---|------|
+|flare_na|      1|rouge1       | 0.0659|   |      |
+|        |       |rouge2       | 0.0140|   |      |
+|        |       |rougeL       | 0.0635|   |      |
+|        |       |bert_score_f1| 0.6358|   |      |
+|        |       |bart_score   |-4.1198|   |      |
+ChatGLM2
+thex
+hf-causal-llama (use_accelerate=True,pretrained=/gemini/pretrain/chatglm2-6b,tokenizer=/gemini/pretrain/chatglm2-6b,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|   Task   |Version| Metric | Value |   |Stderr|
+|----------|------:|--------|------:|---|-----:|
+|flare_thEx|      1|acc     | 0.0380|±  |0.0076|
+|          |       |missing | 0.8177|±  |0.0154|
+|          |       |f1      | 0.0467|   |      |
+|          |       |macro_f1| 0.0546|   |      |
+|          |       |mcc     |-0.0025|   |      |
+
+finevalF
+hf-causal-llama (use_accelerate=True,pretrained=/gemini/pretrain/chatglm2-6b,tokenizer=/gemini/pretrain/chatglm2-6b,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|     Task     |Version| Metric |Value |   |Stderr|
+|--------------|------:|--------|-----:|---|-----:|
+|flare_finevalF|      1|acc     |0.0500|±  |0.0147|
+|              |       |missing |0.8136|±  |0.0263|
+|              |       |f1      |0.0791|   |      |
+|              |       |macro_f1|0.0795|   |      |
+|              |       |mcc     |0.0070|   |      |
+
+flare_idfinsent
+hf-causal-llama (use_accelerate=True,pretrained=/gemini/pretrain/chatglm2-6b,tokenizer=/gemini/pretrain/chatglm2-6b,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 64
+|     Task      |Version| Metric |Value|   |Stderr|
+|---------------|------:|--------|----:|---|-----:|
+|flare_idfinsent|      1|acc     |    0|±  |     0|
+|               |       |missing |    1|±  |     0|
+|               |       |f1      |    0|   |      |
+|               |       |macro_f1|    0|   |      |
+|               |       |mcc     |    0|   |      |
+
+IdFincl
+hf-causal-llama (use_accelerate=True,pretrained=/gemini/pretrain/chatglm2-6b,tokenizer=/gemini/pretrain/chatglm2-6b,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 64
+|    Task     |Version| Metric |Value|   |Stderr|
+|-------------|------:|--------|----:|---|-----:|
+|flare_IdFincl|      1|acc     |    0|±  |     0|
+|             |       |missing |    1|±  |     0|
+|             |       |f1      |    0|   |      |
+|             |       |macro_f1|    0|   |      |
+|             |       |mcc     |    0|   |      |
+
+IdFinReviewsSent
+hf-causal-llama (use_accelerate=True,pretrained=/gemini/pretrain/chatglm2-6b,tokenizer=/gemini/pretrain/chatglm2-6b,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 64
+|         Task         |Version| Metric | Value |   |Stderr|
+|----------------------|------:|--------|------:|---|-----:|
+|flare_IdFinReviewsSent|      1|acc     | 0.0060|±  |0.0017|
+|                      |       |missing | 0.9620|±  |0.0043|
+|                      |       |f1      | 0.0118|   |      |
+|                      |       |macro_f1| 0.0085|   |      |
+|                      |       |mcc     |-0.0019|   |      |
+
+fpb
+hf-causal-llama (use_accelerate=True,pretrained=/gemini/pretrain/chatglm2-6b,tokenizer=/gemini/pretrain/chatglm2-6b,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 64
+|  Task   |Version| Metric |Value|   |Stderr|
+|---------|------:|--------|----:|---|-----:|
+|flare_fbp|      1|acc     |    0|±  |     0|
+|         |       |missing |    1|±  |     0|
+|         |       |f1      |    0|   |      |
+|         |       |macro_f1|    0|   |      |
+|         |       |mcc     |    0|   |      |
+
+fiqasa
+|flare_fiqasa         |      1|acc     |    0|±  |     0|
+|                     |       |missing |    1|±  |     0|
+|                     |       |f1      |    0|   |      |
+|                     |       |macro_f1|    0|   |      |
+|                     |       |mcc     |    0|   |      |
+
+lendingclub
+hf-causal-llama (use_accelerate=True,pretrained=/gemini/pretrain/chatglm2-6b,tokenizer=/gemini/pretrain/chatglm2-6b,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 64
+|        Task         |Version| Metric |Value|   |Stderr|
+|---------------------|------:|--------|----:|---|-----:|
+|flare_cra_lendingclub|      1|acc     |    0|±  |     0|
+|                     |       |missing |    1|±  |     0|
+|                     |       |f1      |    0|   |      |
+|                     |       |macro_f1|    0|   |      |
+|                     |       |mcc     |    0|   |      |
+
+
+indccfraud
+hf-causal-llama (use_accelerate=True,pretrained=/gemini/pretrain/chatglm2-6b,tokenizer=/gemini/pretrain/chatglm2-6b,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 64
+|    Task     |Version| Metric |Value|   |Stderr|
+|-------------|------:|--------|----:|---|-----:|
+|flare_CCFraud|      1|acc     |    0|±  |     0|
+|             |       |missing |    1|±  |     0|
+|             |       |f1      |    0|   |      |
+|             |       |macro_f1|    0|   |      |
+|             |       |mcc     |    0|   |      |
+
+Viefincl
+|flare_viFincl|      1|acc     |    0|±  |     0|
+|             |       |missing |    1|±  |     0|
+|             |       |f1      |    0|   |      |
+|             |       |macro_f1|    0|   |      |
+|             |       |mcc     |    0|   |      |
+
+
+craccf
+|flare_craccf |      1|acc     |    0|±  |     0|
+|             |       |missing |    1|±  |     0|
+|             |       |f1      |    0|   |      |
+|             |       |macro_f1|    0|   |      |
+|             |       |mcc     |    0|   |      |
+
+
+stockATh
+hf-causal-llama (use_accelerate=True,pretrained=/gemini/pretrain/chatglm2-6b,tokenizer=/gemini/pretrain/chatglm2-6b,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 64
+|     Task     |Version| Metric |Value |   |Stderr|
+|--------------|------:|--------|-----:|---|-----:|
+|flare_stockATh|      1|acc     |0.3279|±  |0.0122|
+|              |       |missing |0.0000|±  |0.0000|
+|              |       |f1      |0.1619|   |      |
+|              |       |macro_f1|0.1646|   |      |
+|              |       |mcc     |0.0000|   |      |
+
+flare_sm_aclPH
+hf-causal-llama (use_accelerate=True,pretrained=/gemini/pretrain/chatglm2-6b,tokenizer=/gemini/pretrain/chatglm2-6b,use_fast=True,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 100
+|     Task     |Version| Metric |Value |   |Stderr|
+|--------------|------:|--------|-----:|---|-----:|
+|flare_sm_aclPH|      1|acc     |0.3582|±  |0.0142|
+|              |       |missing |0.0000|±  |0.0000|
+|              |       |f1      |0.1889|   |      |
+|              |       |macro_f1|0.2637|   |      |
+|              |       |mcc     |0.0000|   |      |
+
+indcikm18
+hf-causal-llama (use_accelerate=True,pretrained=/gemini/pretrain/chatglm2-6b,tokenizer=/gemini/pretrain/chatglm2-6b,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 64
+|     Task      |Version| Metric |Value |   |Stderr|
+|---------------|------:|--------|-----:|---|-----:|
+|flare_sm_cikmID|      1|acc     |0.4179|±  |0.0146|
+|               |       |missing |0.0000|±  |0.0000|
+|               |       |f1      |0.2463|   |      |
+|               |       |macro_f1|0.2947|   |      |
+|               |       |mcc     |0.0000|   |      |
+
+Vibigdata
+hf-causal-llama (use_accelerate=True,pretrained=/gemini/pretrain/chatglm2-6b,tokenizer=/gemini/pretrain/chatglm2-6b,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 64
+|      Task      |Version| Metric |Value |   |Stderr|
+|----------------|------:|--------|-----:|---|-----:|
+|flare_vi_bigdata|      1|acc     |0.4477|±  | 0.013|
+|                |       |missing |0.0000|±  | 0.000|
+|                |       |f1      |0.2769|   |      |
+|                |       |macro_f1|0.3092|   |      |
+|                |       |mcc     |0.0000|   |      |
+
+Australian
+hf-causal-llama (use_accelerate=True,pretrained=/gemini/pretrain/chatglm2-6b,tokenizer=/gemini/pretrain/chatglm2-6b,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 64
+|      Task      |Version| Metric |Value |   |Stderr|
+|----------------|------:|--------|-----:|---|-----:|
+|flare_Australian|      1|acc     |0.4436|±  |0.0432|
+|                |       |missing |0.0000|±  |0.0000|
+|                |       |f1      |0.2811|   |      |
+|                |       |macro_f1|0.3184|   |      |
+|                |       |mcc     |0.0765|   |      |
+
+ThGerman
+hf-causal-llama (use_accelerate=True,pretrained=/gemini/pretrain/chatglm2-6b,tokenizer=/gemini/pretrain/chatglm2-6b,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 64
+|     Task     |Version| Metric |Value |   |Stderr|
+|--------------|------:|--------|-----:|---|-----:|
+|flare_ThGerman|      1|acc     |0.6600|±  |0.0336|
+|              |       |missing |0.0000|±  |0.0000|
+|              |       |f1      |0.5248|   |      |
+|              |       |macro_f1|0.3976|   |      |
+|              |       |mcc     |0.0000|   |      |
+
+indfinurlsum
+hf-causal-llama (use_accelerate=True,pretrained=/gemini/pretrain3/chatglm2-6b,tokenizer=/gemini/pretrain3/chatglm2-6b,max_gen_toks=200,use_fast=False,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 16
+|      Task       |Version|   Metric    | Value |   |Stderr|
+|-----------------|------:|-------------|------:|---|------|
+|flare_finURLsumId|      1|rouge1       | 0.0005|   |      |
+|                 |       |rouge2       | 0.0000|   |      |
+|                 |       |rougeL       | 0.0004|   |      |
+|                 |       |bert_score_f1| 0.4883|   |      |
+|                 |       |bart_score   |-8.5113|   |      |
+
+indfintextsum
+hf-causal-llama (use_accelerate=True,pretrained=/gemini/pretrain3/chatglm2-6b,tokenizer=/gemini/pretrain3/chatglm2-6b,max_gen_toks=200,use_fast=False,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 16
+|       Task       |Version|   Metric    | Value |   |Stderr|
+|------------------|------:|-------------|------:|---|------|
+|flare_fintextsumId|      1|rouge1       | 0.0001|   |      |
+|                  |       |rouge2       | 0.0000|   |      |
+|                  |       |rougeL       | 0.0001|   |      |
+|                  |       |bert_score_f1| 0.4768|   |      |
+|                  |       |bart_score   |-8.3216|   |      |
+
+Na
+hf-causal-llama (use_accelerate=True,pretrained=/gemini/pretrain3/chatglm2-6b,tokenizer=/gemini/pretrain3/chatglm2-6b,max_gen_toks=200,use_fast=True,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 4
+|  Task  |Version|   Metric    | Value  |   |Stderr|
+|--------|------:|-------------|-------:|---|------|
+|flare_na|      1|rouge1       |  0.0003|   |      |
+|        |       |rouge2       |  0.0000|   |      |
+|        |       |rougeL       |  0.0003|   |      |
+|        |       |bert_score_f1|  0.4204|   |      |
+|        |       |bart_score   |-10.0096|   |      |
+

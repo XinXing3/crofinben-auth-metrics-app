@@ -1,0 +1,11 @@
+{
+  "status": "success",
+  "count": 400,
+  "skipped_existing": 0,
+  "metrics_count": 2025,
+  "missing_report": {
+    "missing_cells": 0,
+    "total_required_cells": 2025,
+    "by_dataset": {}
+  }
+}

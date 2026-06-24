@@ -1,0 +1,26 @@
+{
+  "results": {
+    "flare_finURLsumId": {
+      "rouge1": 0.6275796599693559,
+      "rouge2": 0.4071753655792456,
+      "rougeL": 0.5679844404064056,
+      "bert_score_f1": 0.5606555003848981,
+      "bart_score": -3.0670038645189246
+    }
+  },
+  "versions": {
+    "flare_finURLsumId": 1
+  },
+  "config": {
+    "model": "gpt-3.5-turbo",
+    "model_args": "use_accelerate=True,use_fast=False,max_gen_toks=150,dtype=float16,trust_remote_code=True",
+    "num_fewshot": 0,
+    "batch_size": "10",
+    "batch_sizes": [],
+    "device": null,
+    "no_cache": true,
+    "limit": null,
+    "bootstrap_iters": 100,
+    "description_dict": {}
+  }
+}

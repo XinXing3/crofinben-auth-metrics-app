@@ -1,0 +1,8 @@
+{
+  "parse_error": null,
+  "db_batches_for_csv_hash": 2875,
+  "latest_unique_batch_keys": 700,
+  "db_checked_expected_metrics": 2025,
+  "db_missing_expected_metrics": 0,
+  "db_missing_detail": {}
+}

@@ -1,0 +1,417 @@
+Baichuan-7B
+thex
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/baichuan_7B_5d86e56,tokenizer=/gemini/pretrain/baichuan_7B_5d86e56,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|   Task   |Version| Metric | Value |   |Stderr|
+|----------|------:|--------|------:|---|-----:|
+|flare_thEx|      1|acc     | 0.1442|±  |0.0140|
+|          |       |missing | 0.1616|±  |0.0147|
+|          |       |f1      | 0.0497|   |      |
+|          |       |macro_f1| 0.0712|   |      |
+|          |       |mcc     |-0.0043|   |      |
+
+finevalF
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/baichuan_7B_5d86e56,tokenizer=/gemini/pretrain/baichuan_7B_5d86e56,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|     Task     |Version| Metric | Value |   |Stderr|
+|--------------|------:|--------|------:|---|-----:|
+|flare_finevalF|      1|acc     | 0.1500|±  |0.0241|
+|              |       |missing | 0.2773|±  |0.0302|
+|              |       |f1      | 0.1041|   |      |
+|              |       |macro_f1| 0.1078|   |      |
+|              |       |mcc     |-0.0456|   |      |
+
+flare_idfinsent
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/baichuan_7B_5d86e56,tokenizer=/gemini/pretrain/baichuan_7B_5d86e56,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|     Task      |Version| Metric |Value |   |Stderr|
+|---------------|------:|--------|-----:|---|-----:|
+|flare_idfinsent|      1|acc     |0.3630|±  |0.0108|
+|               |       |missing |0.1210|±  |0.0073|
+|               |       |f1      |0.3485|   |      |
+|               |       |macro_f1|0.2731|   |      |
+|               |       |mcc     |0.0218|   |      |
+
+IdFincl
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/baichuan_7B_5d86e56,tokenizer=/gemini/pretrain/baichuan_7B_5d86e56,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|    Task     |Version| Metric |Value |   |Stderr|
+|-------------|------:|--------|-----:|---|-----:|
+|flare_IdFincl|      1|acc     |0.0035|±  |0.0013|
+|             |       |missing |0.9820|±  |0.0030|
+|             |       |f1      |0.0051|   |      |
+|             |       |macro_f1|0.0149|   |      |
+|             |       |mcc     |0.0172|   |      |
+
+IdFinReviewsSent
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/baichuan_7B_5d86e56,tokenizer=/gemini/pretrain/baichuan_7B_5d86e56,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|         Task         |Version| Metric |Value |   |Stderr|
+|----------------------|------:|--------|-----:|---|-----:|
+|flare_IdFinReviewsSent|      1|acc     |0.0125|±  |0.0025|
+|                      |       |missing |0.8914|±  |0.0070|
+|                      |       |f1      |0.0190|   |      |
+|                      |       |macro_f1|0.0373|   |      |
+|                      |       |mcc     |0.0119|   |      |
+fpb
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/baichuan_7B_5d86e56,tokenizer=/gemini/pretrain/baichuan_7B_5d86e56,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|  Task   |Version| Metric | Value |   |Stderr|
+|---------|------:|--------|------:|---|-----:|
+|flare_fbp|      1|acc     | 0.0134|±  |0.0037|
+|         |       |missing | 0.9402|±  |0.0076|
+|         |       |f1      | 0.0228|   |      |
+|         |       |macro_f1| 0.0298|   |      |
+|         |       |mcc     |-0.0133|   |      |
+
+fiqasa
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/baichuan_7B_5d86e56,tokenizer=/gemini/pretrain/baichuan_7B_5d86e56,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|    Task    |Version| Metric | Value |   |Stderr|
+|------------|------:|--------|------:|---|-----:|
+|flare_fiqasa|      1|acc     | 0.0086|±  |0.0061|
+|            |       |missing | 0.9657|±  |0.0120|
+|            |       |f1      | 0.0164|   |      |
+|            |       |macro_f1| 0.0128|   |      |
+|            |       |mcc     |-0.0203|   |      |
+
+lendingclub
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/baichuan_7B_5d86e56,tokenizer=/gemini/pretrain/baichuan_7B_5d86e56,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|        Task         |Version| Metric | Value |   |Stderr|
+|---------------------|------:|--------|------:|---|-----:|
+|flare_cra_lendingclub|      1|acc     | 0.0004|±  |0.0004|
+|                     |       |missing | 0.9978|±  |0.0009|
+|                     |       |f1      | 0.0007|   |      |
+|                     |       |macro_f1| 0.0019|   |      |
+|                     |       |mcc     |-0.0015|   |      |
+indccfraud
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/baichuan_7B_5d86e56,tokenizer=/gemini/pretrain/baichuan_7B_5d86e56,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|    Task     |Version| Metric |Value |   |Stderr|
+|-------------|------:|--------|-----:|---|-----:|
+|flare_CCFraud|      1|acc     |0.2283|±  |0.0092|
+|             |       |missing |0.6196|±  |0.0106|
+|             |       |f1      |0.3536|   |      |
+|             |       |macro_f1|0.1230|   |      |
+|             |       |mcc     |0.0451|   |      |
+viefincl
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/baichuan_7B_5d86e56,tokenizer=/gemini/pretrain/baichuan_7B_5d86e56,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|    Task     |Version| Metric |Value |   |Stderr|
+|-------------|------:|--------|-----:|---|-----:|
+|flare_viFincl|      1|acc     |0.0255|±  |0.0035|
+|             |       |missing |0.9445|±  |0.0051|
+|             |       |f1      |0.0299|   |      |
+|             |       |macro_f1|0.0242|   |      |
+|             |       |mcc     |0.0916|   |      |
+
+
+craccf
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/baichuan_7B_5d86e56,tokenizer=/gemini/pretrain/baichuan_7B_5d86e56,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|    Task    |Version| Metric |Value |   |Stderr|
+|------------|------:|--------|-----:|---|-----:|
+|flare_craccf|      1|acc     |0.8201|±  |0.0080|
+|            |       |missing |0.1694|±  |0.0079|
+|            |       |f1      |0.9002|   |      |
+|            |       |macro_f1|0.4507|   |      |
+|            |       |mcc     |0.0068|   |      |
+
+
+stockATh
+
+model"hf-causal-vllm"
+model_args"use_accelerate=True,pretrained=/gemini/pretrain/baichuan_7B_5d86e56,tokenizer=/gemini/pretrain/baichuan_7B_5d86e56,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True"
+num_fewshot0
+batch_size"8"
+batch_sizes[] 0 items
+devicenull
+no_cachetrue
+limitnull
+bootstrap_iters100
+description_dict{}
+
+acc0.32791327913279134
+acc_stderr0.01222351611045234
+missing0
+missing_stderr0
+f10.1619490072451745
+macro_f10.16462585034013608
+mcc0
+
+flare_sm_aclPH
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/baichuan_7B_5d86e56,tokenizer=/gemini/pretrain/baichuan_7B_5d86e56,use_fast=True,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 100
+|     Task     |Version| Metric | Value |   |Stderr|
+|--------------|------:|--------|------:|---|-----:|
+|flare_sm_aclPH|      1|acc     | 0.3784|±  |0.0144|
+|              |       |missing | 0.0000|±  |0.0000|
+|              |       |f1      | 0.3050|   |      |
+|              |       |macro_f1| 0.3461|   |      |
+|              |       |mcc     |-0.0560|   |      |
+indcikm18
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/baichuan_7B_5d86e56,tokenizer=/gemini/pretrain/baichuan_7B_5d86e56,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|     Task      |Version| Metric | Value |   |Stderr|
+|---------------|------:|--------|------:|---|-----:|
+|flare_sm_cikmID|      1|acc     | 0.4680|±  |0.0148|
+|               |       |missing | 0.0000|±  |0.0000|
+|               |       |f1      | 0.4559|   |      |
+|               |       |macro_f1| 0.4637|   |      |
+|               |       |mcc     |-0.0087|   |      |
+Vibigdata
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/baichuan_7B_5d86e56,tokenizer=/gemini/pretrain/baichuan_7B_5d86e56,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|      Task      |Version| Metric | Value |   |Stderr|
+|----------------|------:|--------|------:|---|-----:|
+|flare_vi_bigdata|      1|acc     | 0.4443|±  | 0.013|
+|                |       |missing | 0.0000|±  | 0.000|
+|                |       |f1      | 0.3244|   |      |
+|                |       |macro_f1| 0.3503|   |      |
+|                |       |mcc     |-0.0419|   |      |
+
+Australian
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/baichuan_7B_5d86e56,tokenizer=/gemini/pretrain/baichuan_7B_5d86e56,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|      Task      |Version| Metric |Value |   |Stderr|
+|----------------|------:|--------|-----:|---|-----:|
+|flare_Australian|      1|acc     |0.4361|±  |0.0432|
+|                |       |missing |0.0000|±  |0.0000|
+|                |       |f1      |0.2649|   |      |
+|                |       |macro_f1|0.3037|   |      |
+|                |       |mcc     |0.0000|   |      |
+
+ThGerman
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/baichuan_7B_5d86e56,tokenizer=/gemini/pretrain/baichuan_7B_5d86e56,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|     Task     |Version| Metric |Value |   |Stderr|
+|--------------|------:|--------|-----:|---|-----:|
+|flare_ThGerman|      1|acc     |0.6600|±  |0.0336|
+|              |       |missing |0.0000|±  |0.0000|
+|              |       |f1      |0.5248|   |      |
+|              |       |macro_f1|0.3976|   |      |
+|              |       |mcc     |0.0000|   |      |
+indfinurlsum
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain3/baichuan_7B_5d86e56,tokenizer=/gemini/pretrain3/baichuan_7B_5d86e56,max_gen_toks=200,use_fast=False,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|      Task       |Version|   Metric    | Value |   |Stderr|
+|-----------------|------:|-------------|------:|---|------|
+|flare_finURLsumId|      1|rouge1       | 0.0884|   |      |
+|                 |       |rouge2       | 0.0651|   |      |
+|                 |       |rougeL       | 0.0877|   |      |
+|                 |       |bert_score_f1| 0.5515|   |      |
+|                 |       |bart_score   |-5.6228|   |      |
+
+indfintextsum
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain3/baichuan_7B_5d86e56,tokenizer=/gemini/pretrain3/baichuan_7B_5d86e56,max_gen_toks=200,use_fast=False,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|       Task       |Version|   Metric    | Value |   |Stderr|
+|------------------|------:|-------------|------:|---|------|
+|flare_fintextsumId|      1|rouge1       | 0.0933|   |      |
+|                  |       |rouge2       | 0.0365|   |      |
+|                  |       |rougeL       | 0.0809|   |      |
+|                  |       |bert_score_f1| 0.5865|   |      |
+|                  |       |bart_score   |-6.2226|   |      |
+Na
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain3/baichuan_7B_5d86e56,tokenizer=/gemini/pretrain3/baichuan_7B_5d86e56,max_gen_toks=200,use_fast=False,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|  Task  |Version|   Metric    | Value |   |Stderr|
+|--------|------:|-------------|------:|---|------|
+|flare_na|      1|rouge1       | 0.0911|   |      |
+|        |       |rouge2       | 0.0256|   |      |
+|        |       |rougeL       | 0.0886|   |      |
+|        |       |bert_score_f1| 0.6354|   |      |
+|        |       |bart_score   |-3.9705|   |      |
+Baichuan2-7B-base
+thex
+{
+  "results": {
+    "flare_thEx": {
+      "acc": 0.1648177496038035,
+      "acc_stderr": 0.014781630546661602,
+      "missing": 0.17115689381933438,
+      "missing_stderr": 0.015005935942811521,
+      "f1": 0.063105717625341,
+      "macro_f1": 0.08671958629605687,
+      "mcc": 0.039705298731493
+    }
+  },
+  "versions": {
+    "flare_thEx": 1
+  },
+  "config": {
+    "model": "hf-causal-vllm",
+    "model_args": "use_accelerate=True,pretrained=/gemini/pretrain/Baichuan2-7B-Base,tokenizer=/gemini/pretrain/Baichuan2-7B-Base,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True",
+    "num_fewshot": 0,
+    "batch_size": "8",
+    "batch_sizes": [],
+    "device": null,
+    "no_cache": true,
+    "limit": null,
+    "bootstrap_iters": 100,
+    "description_dict": {}
+  }
+}
+
+finevalF
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/Baichuan2-7B-Base,tokenizer=/gemini/pretrain/Baichuan2-7B-Base,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|     Task     |Version| Metric |Value |   |Stderr|
+|--------------|------:|--------|-----:|---|-----:|
+|flare_finevalF|      1|acc     |0.2273|±  |0.0283|
+|              |       |missing |0.1545|±  |0.0244|
+|              |       |f1      |0.1316|   |      |
+|              |       |macro_f1|0.1321|   |      |
+|              |       |mcc     |0.0381|   |      |
+
+flare_idfinsent
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/Baichuan2-7B-Base,tokenizer=/gemini/pretrain/Baichuan2-7B-Base,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|     Task      |Version| Metric |Value |   |Stderr|
+|---------------|------:|--------|-----:|---|-----:|
+|flare_idfinsent|      1|acc     |0.1715|±  |0.0084|
+|               |       |missing |0.3590|±  |0.0107|
+|               |       |f1      |0.1806|   |      |
+|               |       |macro_f1|0.1701|   |      |
+|               |       |mcc     |0.0064|   |      |
+IdFincl
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/Baichuan2-7B-Base,tokenizer=/gemini/pretrain/Baichuan2-7B-Base,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|    Task     |Version| Metric |Value |   |Stderr|
+|-------------|------:|--------|-----:|---|-----:|
+|flare_IdFincl|      1|acc     |0.0065|±  |0.0018|
+|             |       |missing |0.9760|±  |0.0034|
+|             |       |f1      |0.0103|   |      |
+|             |       |macro_f1|0.0238|   |      |
+|             |       |mcc     |0.0281|   |      |
+
+IdFinReviewsSent
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/Baichuan2-7B-Base,tokenizer=/gemini/pretrain/Baichuan2-7B-Base,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|         Task         |Version| Metric |Value |   |Stderr|
+|----------------------|------:|--------|-----:|---|-----:|
+|flare_IdFinReviewsSent|      1|acc     |0.0260|±  |0.0036|
+|                      |       |missing |0.8334|±  |0.0083|
+|                      |       |f1      |0.0449|   |      |
+|                      |       |macro_f1|0.0417|   |      |
+|                      |       |mcc     |0.0231|   |      |
+fpb
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/Baichuan2-7B-Base,tokenizer=/gemini/pretrain/Baichuan2-7B-Base,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|  Task   |Version| Metric | Value |   |Stderr|
+|---------|------:|--------|------:|---|-----:|
+|flare_fbp|      1|acc     | 0.1381|±  |0.0111|
+|         |       |missing | 0.4412|±  |0.0160|
+|         |       |f1      | 0.1067|   |      |
+|         |       |macro_f1| 0.1135|   |      |
+|         |       |mcc     |-0.0451|   |      |
+
+fiqasa
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/Baichuan2-7B-Base,tokenizer=/gemini/pretrain/Baichuan2-7B-Base,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|    Task    |Version| Metric |Value |   |Stderr|
+|------------|------:|--------|-----:|---|-----:|
+|flare_fiqasa|      1|acc     |0.1202|±  |0.0213|
+|            |       |missing |0.7296|±  |0.0292|
+|            |       |f1      |0.1614|   |      |
+|            |       |macro_f1|0.1736|   |      |
+|            |       |mcc     |0.0451|   |      |
+lendingclub
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/Baichuan2-7B-Base,tokenizer=/gemini/pretrain/Baichuan2-7B-Base,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|        Task         |Version| Metric | Value |   |Stderr|
+|---------------------|------:|--------|------:|---|-----:|
+|flare_cra_lendingclub|      1|acc     | 0.0398|±  |0.0038|
+|                     |       |missing | 0.7718|±  |0.0081|
+|                     |       |f1      | 0.0372|   |      |
+|                     |       |macro_f1| 0.0941|   |      |
+|                     |       |mcc     |-0.0141|   |      |
+indccfraud
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/Baichuan2-7B-Base,tokenizer=/gemini/pretrain/Baichuan2-7B-Base,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|    Task     |Version| Metric | Value |   |Stderr|
+|-------------|------:|--------|------:|---|-----:|
+|flare_CCFraud|      1|acc     | 0.2440|±  |0.0094|
+|             |       |missing | 0.7288|±  |0.0097|
+|             |       |f1      | 0.3766|   |      |
+|             |       |macro_f1| 0.1030|   |      |
+|             |       |mcc     |-0.0139|   |      |
+Viefincl
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/Baichuan2-7B-Base,tokenizer=/gemini/pretrain/Baichuan2-7B-Base,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|    Task     |Version| Metric |Value |   |Stderr|
+|-------------|------:|--------|-----:|---|-----:|
+|flare_viFincl|      1|acc     |0.0610|±  |0.0054|
+|             |       |missing |0.8975|±  |0.0068|
+|             |       |f1      |0.0812|   |      |
+|             |       |macro_f1|0.0795|   |      |
+|             |       |mcc     |0.1563|   |      |
+
+craccf
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/Baichuan2-7B-Base,tokenizer=/gemini/pretrain/Baichuan2-7B-Base,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|    Task    |Version| Metric | Value |   |Stderr|
+|------------|------:|--------|------:|---|-----:|
+|flare_craccf|      1|acc     | 0.6845|±  |0.0097|
+|            |       |missing | 0.2141|±  |0.0086|
+|            |       |f1      | 0.8119|   |      |
+|            |       |macro_f1| 0.4065|   |      |
+|            |       |mcc     |-0.0030|   |      |
+
+Stockmovement
+stockATh
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/Baichuan2-7B-Base,tokenizer=/gemini/pretrain/Baichuan2-7B-Base,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|     Task     |Version| Metric |Value |   |Stderr|
+|--------------|------:|--------|-----:|---|-----:|
+|flare_stockATh|      1|acc     |0.3279|±  |0.0122|
+|              |       |missing |0.0000|±  |0.0000|
+|              |       |f1      |0.1619|   |      |
+|              |       |macro_f1|0.1646|   |      |
+|              |       |mcc     |0.0000|   |      |
+
+flare_sm_aclPH
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/Baichuan2-7B-Base,tokenizer=/gemini/pretrain/Baichuan2-7B-Base,use_fast=True,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 100
+|     Task     |Version| Metric | Value |   |Stderr|
+|--------------|------:|--------|------:|---|-----:|
+|flare_sm_aclPH|      1|acc     | 0.3995|±  |0.0145|
+|              |       |missing | 0.0000|±  |0.0000|
+|              |       |f1      | 0.3440|   |      |
+|              |       |macro_f1| 0.3773|   |      |
+|              |       |mcc     |-0.0189|   |      |
+
+indcikm18
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/Baichuan2-7B-Base,tokenizer=/gemini/pretrain/Baichuan2-7B-Base,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|     Task      |Version| Metric | Value |   |Stderr|
+|---------------|------:|--------|------:|---|-----:|
+|flare_sm_cikmID|      1|acc     | 0.4899|±  |0.0148|
+|               |       |missing | 0.0000|±  |0.0000|
+|               |       |f1      | 0.4934|   |      |
+|               |       |macro_f1| 0.4867|   |      |
+|               |       |mcc     |-0.0194|   |      |
+Vibigdata
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/Baichuan2-7B-Base,tokenizer=/gemini/pretrain/Baichuan2-7B-Base,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|      Task      |Version| Metric |Value |   |Stderr|
+|----------------|------:|--------|-----:|---|-----:|
+|flare_vi_bigdata|      1|acc     |0.4477|±  | 0.013|
+|                |       |missing |0.0000|±  | 0.000|
+|                |       |f1      |0.2769|   |      |
+|                |       |macro_f1|0.3092|   |      |
+|                |       |mcc     |0.0000|   |      |
+Australian
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/Baichuan2-7B-Base,tokenizer=/gemini/pretrain/Baichuan2-7B-Base,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|      Task      |Version| Metric |Value |   |Stderr|
+|----------------|------:|--------|-----:|---|-----:|
+|flare_Australian|      1|acc     |0.4361|±  |0.0432|
+|                |       |missing |0.0000|±  |0.0000|
+|                |       |f1      |0.2649|   |      |
+|                |       |macro_f1|0.3037|   |      |
+|                |       |mcc     |0.0000|   |      |
+ThGerman
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/Baichuan2-7B-Base,tokenizer=/gemini/pretrain/Baichuan2-7B-Base,use_fast=False,max_gen_toks=1024,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|     Task     |Version| Metric |Value |   |Stderr|
+|--------------|------:|--------|-----:|---|-----:|
+|flare_ThGerman|      1|acc     |0.6600|±  |0.0336|
+|              |       |missing |0.0000|±  |0.0000|
+|              |       |f1      |0.5248|   |      |
+|              |       |macro_f1|0.3976|   |      |
+|              |       |mcc     |0.0000|   |      |
+
+indfinurlsum
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain3/Baichuan2-7B-Base,tokenizer=/gemini/pretrain3/Baichuan2-7B-Base,max_gen_toks=200,use_fast=False,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|      Task       |Version|   Metric    | Value |   |Stderr|
+|-----------------|------:|-------------|------:|---|------|
+|flare_finURLsumId|      1|rouge1       | 0.0650|   |      |
+|                 |       |rouge2       | 0.0455|   |      |
+|                 |       |rougeL       | 0.0641|   |      |
+|                 |       |bert_score_f1| 0.4438|   |      |
+|                 |       |bart_score   |-6.8007|   |      |
+indfintextsum
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain3/Baichuan2-7B-Base,tokenizer=/gemini/pretrain3/Baichuan2-7B-Base,max_gen_toks=200,use_fast=False,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|       Task       |Version|   Metric    | Value |   |Stderr|
+|------------------|------:|-------------|------:|---|------|
+|flare_fintextsumId|      1|rouge1       | 0.0398|   |      |
+|                  |       |rouge2       | 0.0139|   |      |
+|                  |       |rougeL       | 0.0352|   |      |
+|                  |       |bert_score_f1| 0.5328|   |      |
+|                  |       |bart_score   |-7.3473|   |      | 
+Na
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain3/Baichuan2-7B-Base,tokenizer=/gemini/pretrain3/Baichuan2-7B-Base,max_gen_toks=200,use_fast=False,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|  Task  |Version|   Metric    | Value |   |Stderr|
+|--------|------:|-------------|------:|---|------|
+|flare_na|      1|rouge1       | 0.0567|   |      |
+|        |       |rouge2       | 0.0117|   |      |
+|        |       |rougeL       | 0.0548|   |      |
+|        |       |bert_score_f1| 0.6322|   |      |
+|        |       |bart_score   |-4.0255|   |      |

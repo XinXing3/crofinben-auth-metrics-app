@@ -1,0 +1,48 @@
+@startuml
+left to right direction
+skinparam dpi 150
+
+actor "研究人员" as Researcher
+actor "模型开发者" as Developer
+actor "决策者（金融应用）" as DecisionMaker
+actor "管理员" as Admin
+
+rectangle "CroFinben 基准评测展示系统" {
+  usecase "上传结果文件" as UC_Upload
+  usecase "预校验导入文件" as UC_Validate
+  usecase "查看排行榜 / 排序" as UC_ViewLeaderboard
+  usecase "模型对比分析（雷达/柱状）" as UC_Compare
+  usecase "跨模型 JSON 指令查询" as UC_CrossQuery
+  usecase "抽取样例并回填查询" as UC_ExtractSample
+  usecase "任务与指标配置管理" as UC_Config
+  usecase "导入批次审计与回滚" as UC_Audit
+  usecase "用户与权限管理" as UC_UserMgmt
+}
+
+Researcher --> UC_ViewLeaderboard
+Researcher --> UC_Compare
+Researcher --> UC_CrossQuery
+Researcher --> UC_ExtractSample
+
+Developer --> UC_Upload
+Developer --> UC_Validate
+Developer --> UC_Config
+Developer --> UC_Compare
+
+DecisionMaker --> UC_ViewLeaderboard
+DecisionMaker --> UC_Compare
+DecisionMaker --> UC_Audit
+
+Admin --> UC_Config
+Admin --> UC_Audit
+Admin --> UC_UserMgmt
+
+UC_Upload .> UC_Validate : includes
+UC_Validate .> UC_Audit : logs
+UC_Config .> UC_ViewLeaderboard : affects
+
+note right of UC_CrossQuery
+  支持：样例加载、跨模型聚合、结果表格展示
+end note
+
+@enduml

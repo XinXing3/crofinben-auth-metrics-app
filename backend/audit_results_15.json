@@ -1,0 +1,43 @@
+{
+  "leaderboard_id": 15,
+  "csv_path": "D:\\ProgramData\\crofinben-auth-metrics-app\\Results_json\\results.csv",
+  "csv_models": 25,
+  "csv_datasets": 16,
+  "dry_run": {
+    "planned_items": 400,
+    "expected_batches": 400,
+    "expected_model_results": 2025,
+    "csv_missing_cells": 0,
+    "csv_total_required_cells": 2025,
+    "csv_missing_by_dataset": {},
+    "csv_missing_by_dataset_metric": {},
+    "service_response": {
+      "status": "success",
+      "dry_run": true,
+      "count": 400,
+      "missing_report": {
+        "missing_cells": 0,
+        "total_required_cells": 2025,
+        "by_dataset": {}
+      }
+    }
+  },
+  "force_reimport": {
+    "status": "success",
+    "count": 400,
+    "skipped_existing": 0,
+    "metrics_count": 2025,
+    "missing_report": {
+      "missing_cells": 0,
+      "total_required_cells": 2025,
+      "by_dataset": {}
+    }
+  },
+  "db_audit": {
+    "db_batches_for_csv_hash": 400,
+    "db_model_results_for_csv_hash": 2025,
+    "db_checked_expected_metrics": 2025,
+    "db_missing_expected_metrics": 0,
+    "db_missing_detail": {}
+  }
+}

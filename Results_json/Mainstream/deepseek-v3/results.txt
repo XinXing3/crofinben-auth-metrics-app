@@ -1,0 +1,139 @@
+Deepseek-v3
+(use_accelerate=True,use_fast=False,max_gen_toks=150,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 2
+|    Task    |Version|   Metric    | Value |   |Stderr|
+|------------|------:|-------------|------:|---|------|
+|flare_edtsum|      1|rouge1       | 0.1678|   |      |
+|            |       |rouge2       | 0.0693|   |      |
+|            |       |rougeL       | 0.1261|   |      |
+|            |       |bert_score_f1| 0.3838|   |      |
+|            |       |bart_score   |-3.1070|   |      
+
+
+(use_accelerate=True,use_fast=False,max_gen_toks=150,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 2
+|     Task      |Version| Metric |Value |   |Stderr|
+|---------------|------:|--------|-----:|---|-----:|
+|flare_zh_stocka|      1|acc     |0.3913|±  |0.0127|
+|               |       |missing |0.0020|±  |0.0012|
+|               |       |f1      |0.3092|   |      |
+|               |       |macro_f1|0.3132|   |      |
+|               |       |mcc     |0.1129|   |      ||
+
+(use_accelerate=True,use_fast=False,max_gen_toks=150,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 2
+|   Task    |Version| Metric |Value |   |Stderr|
+|-----------|------:|--------|-----:|---|-----:|
+|flare_zh_fe|      1|acc     |0.6569|±  |0.0106|
+|           |       |missing |0.0000|±  |0.0000|
+|           |       |f1      |0.6378|   |      |
+|           |       |macro_f1|0.6119|   |      |
+|           |       |mcc     |0.4994|   |      |
+
+gpt-3.5-turbo (use_accelerate=True,use_fast=False,max_gen_toks=150,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 2
+|   Task    |Version| Metric |Value |   |Stderr|
+|-----------|------:|--------|-----:|---|-----:|
+|flare_zh_nl|      1|acc     |0.7952|±  |0.0136|
+|           |       |missing |0.0011|±  |0.0011|
+|           |       |f1      |0.8316|   |      |
+|           |       |macro_f1|0.6707|   |      |
+|           |       |mcc     |0.6948|   |      |
+
+gpt-3.5-turbo (use_accelerate=True,use_fast=False,max_gen_toks=150,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 2
+|  Task   |Version| Metric |Value |   |Stderr|
+|---------|------:|--------|-----:|---|-----:|
+|flare_fpb|      1|acc     |0.4868|±  |0.0082|
+|         |       |missing |0.0556|±  |0.0038|
+|         |       |f1      |0.4534|   |      |
+|         |       |macro_f1|0.4490|   |      |
+|         |       |mcc     |0.0166|   |      |
+
+gpt-3.5-turbo (use_accelerate=True,use_fast=False,max_gen_toks=150,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 2
+|    Task    |Version| Metric | Value |   |Stderr|
+|------------|------:|--------|------:|---|-----:|
+|flare_sm_acl|      1|acc     | 0.5056|±  |0.0082|
+|            |       |missing | 0.0000|±  |0.0000|
+|            |       |f1      | 0.4369|   |      |
+|            |       |macro_f1| 0.4316|   |      |
+|            |       |mcc     |-0.0093|   |      |
+
+gpt-3.5-turbo (use_accelerate=True,use_fast=False,max_gen_toks=150,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 2
+|   Task    |Version|   Metric    | Value |   |Stderr|
+|-----------|------:|-------------|------:|---|------|
+|flare_zh_na|      1|rouge1       | 0.2808|   |      |
+|           |       |rouge2       | 0.0988|   |      |
+|           |       |rougeL       | 0.2761|   |      |
+|           |       |bert_score_f1| 0.6517|   |      |
+|           |       |bart_score   |-3.2109|   |      |
+
+(use_accelerate=True,use_fast=False,max_gen_toks=60,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 256
+|     Task      |Version| Metric |Value |   |Stderr|
+|---------------|------:|--------|-----:|---|-----:|
+|flare_headlines|      1|acc     |0.7610|±  |0.0030|
+|               |       |missing |0.0107|±  |0.0007|
+|               |       |f1      |0.7585|   |      |
+|               |       |macro_f1|0.7164|   |      |
+|               |       |mcc     |0.4352|   |      |
+gpt-4o-mini
+gpt-3.5-turbo (use_accelerate=True,use_fast=False,max_gen_toks=150,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 2
+|   Task    |Version| Metric |Value |   |Stderr|
+|-----------|------:|--------|-----:|---|-----:|
+|flare_zh_fe|      1|acc     |0.6342|±  |0.0107|
+|           |       |missing |0.0045|±  |0.0015|
+|           |       |f1      |0.6337|   |      |
+|           |       |macro_f1|0.6187|   |      |
+|           |       |mcc     |0.4656|   |      |
+
+gpt-3.5-turbo (use_accelerate=True,use_fast=False,max_gen_toks=150,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 2
+|     Task      |Version| Metric |Value |   |Stderr|
+|---------------|------:|--------|-----:|---|-----:|
+|flare_zh_stocka|      1|acc     |0.4049|±  |0.0128|
+|               |       |missing |0.0007|±  |0.0007|
+|               |       |f1      |0.3523|   |      |
+|               |       |macro_f1|0.3549|   |      |
+|               |       |mcc     |0.1332|   |      |
+
+gpt-3.5-turbo (use_accelerate=True,use_fast=False,max_gen_toks=150,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 10
+|    Task    |Version|   Metric    | Value |   |Stderr|
+|------------|------:|-------------|------:|---|-----:|
+|flare_sm_acl|      1|acc          | 0.4898|±  |0.0082|
+|            |       |missing      | 0.0000|±  |0.0000|
+|            |       |f1           | 0.4886|   |      |
+|            |       |macro_f1     | 0.4891|   |      |
+|            |       |mcc          |-0.0180|   |      |
+
+|flare_zh_na |      1|rouge1       | 0.2767|   |      |
+|            |       |rouge2       | 0.0968|   |      |
+|            |       |rougeL       | 0.2720|   |      |
+|            |       |bert_score_f1| 0.6555|   |      |
+|            |       |bart_score   |-3.1563|   |      |
+
+gpt-3.5-turbo (use_accelerate=True,use_fast=False,max_gen_toks=150,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 2
+|    Task    |Version|   Metric    | Value |   |Stderr|
+|------------|------:|-------------|------:|---|------|
+|flare_edtsum|      1|rouge1       | 0.1823|   |      |
+|            |       |rouge2       | 0.0769|   |      |
+|            |       |rougeL       | 0.1375|   |      |
+|            |       |bert_score_f1| 0.3943|   |      |
+|            |       |bart_score   |-3.0893|   |      |
+
+gpt-3.5-turbo (use_accelerate=True,use_fast=False,max_gen_toks=150,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 2
+|   Task    |Version| Metric |Value |   |Stderr|
+|-----------|------:|--------|-----:|---|-----:|
+|flare_fpb  |      1|acc     |0.4979|±  |0.0161|
+|           |       |missing |0.0000|±  |0.0000|
+|           |       |f1      |0.4519|   |      |
+|           |       |macro_f1|0.5780|   |      |
+|           |       |mcc     |0.3863|   |      |
+
+|flare_zh_nl|      1|acc     |0.7002|±  |0.0154|
+|           |       |missing |0.0034|±  |0.0020|
+|           |       |f1      |0.7454|   |      |
+|           |       |macro_f1|0.5837|   |      |
+|           |       |mcc     |0.5822|   |      |
+
+ (use_accelerate=True,use_fast=True,max_gen_toks=60,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 256
+|     Task      |Version| Metric |Value |   |Stderr|
+|---------------|------:|--------|-----:|---|-----:|
+|flare_headlines|      1|acc     |0.7252|±  |0.0031|
+|               |       |missing |0.0000|±  |0.0000|
+|               |       |f1      |0.7206|   |      |
+|               |       |macro_f1|0.6739|   |      |
+|               |       |mcc     |0.3500|   |      |

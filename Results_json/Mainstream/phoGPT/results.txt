@@ -1,0 +1,270 @@
+phogpt
+flare_zh_afqmc 
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain3/PhoGpt,tokenizer=/gemini/pretrain3/PhoGpt,use_fast=True,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 100
+|     Task     |Version| Metric |Value |   |Stderr|
+|--------------|------:|--------|-----:|---|-----:|
+|flare_zh_afqmc|      1|acc     |0.4045|±  |0.0075|
+|              |       |missing |0.4048|±  |0.0075|
+|              |       |f1      |0.4364|   |      |
+|              |       |macro_f1|0.3179|   |      |
+
+flare_zh_corpus 
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain3/PhoGpt,tokenizer=/gemini/pretrain3/PhoGpt,use_fast=True,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 100
+|     Task      |Version| Metric |Value |   |Stderr|
+|---------------|------:|--------|-----:|---|-----:|
+|flare_zh_corpus|      1|acc     |0.3895|±  |0.0049|
+|               |       |missing |0.2048|±  |0.0040|
+|               |       |f1      |0.3041|   |      |
+|               |       |macro_f1|0.3041|   |      |
+
+flare_zh_fe 
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain3/PhoGpt,tokenizer=/gemini/pretrain3/PhoGpt,use_fast=True,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 100
+|      Task      |Version| Metric |Value |   |Stderr|
+|----------------|------:|--------|-----:|---|-----:|
+|flare_zh_fe     |      1|acc     |0.1629|±  |0.0082|
+|                |       |missing |0.6490|±  |0.0106|
+|                |       |f1      |0.1925|   |      |
+|                |       |macro_f1|0.1527|   |      |
+
+flare_zh_fineval 
+|flare_zh_fineval|      1|acc     |0.1622|±  |0.0248|
+|                |       |missing |0.4054|±  |0.0330|
+|                |       |f1      |0.1283|   |      |
+|                |       |macro_f1|0.1375|   |      |
+
+
+flare_zh_nl 
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain3/PhoGpt,tokenizer=/gemini/pretrain3/PhoGpt,use_fast=True,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 100
+|    Task    |Version| Metric |Value |   |Stderr|
+|------------|------:|--------|-----:|---|-----:|
+|flare_zh_nl |      1|acc     |0.1120|±  |0.0106|
+|            |       |missing |0.8020|±  |0.0134|
+|            |       |f1      |0.1690|   |      |
+|            |       |macro_f1|0.1088|   |      |
+
+flare_zh_nl2
+|flare_zh_nl2|      1|acc     |0.0011|±  |0.0011|
+|            |       |missing |0.9389|±  |0.0081|
+|            |       |f1      |0.0022|   |      |
+|            |       |macro_f1|0.0015|   |      |
+
+
+flare_zh_nsp
+|flare_zh_nsp|      1|acc     |0.1560|±  |0.0162|
+|            |       |missing |0.7180|±  |0.0201|
+|            |       |f1      |0.2264|   |      |
+|            |       |macro_f1|0.2213|   |      |
+
+
+flare_zh_re
+|flare_zh_re |      1|acc     |0.0390|±  |0.0050|
+|            |       |missing |0.7253|±  |0.0116|
+|            |       |f1      |0.0527|   |      |
+|            |       |macro_f1|0.0443|   |      |
+
+
+flare_zh_stocka
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain3/PhoGpt,tokenizer=/gemini/pretrain3/PhoGpt,use_fast=True,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 100
+|     Task      |Version| Metric  |Value |   |Stderr|
+|---------------|------:|---------|-----:|---|-----:|
+|flare_zh_stocka|      1|acc      |0.0000|±  |0.0000|
+|               |       |missing  |1.0000|±  |0.0000|
+|               |       |f1       |0.0000|   |      |
+|               |       |macro_f1 |0.0000|   |      |
+
+flare_zh_stockb
+|flare_zh_stockb|      1|acc      |0.0505|±  |0.0049|
+|               |       |missing  |0.8761|±  |0.0074|
+|               |       |f1       |0.0872|   |      |
+|               |       |macro_f1 |0.0687|   |      |
+
+flare_zh_19ccks
+|flare_zh_19ccks|      1|precision|0.0003|   |      |
+|               |       |recall   |0.0009|   |      |
+|               |       |f1       |0.0004|   |      |
+
+
+flare_zh_20ccks
+|flare_zh_20ccks|      1|precision|0.0003|   |      |
+|               |       |recall   |0.0024|   |      |
+|               |       |f1       |0.0006|   |      |
+
+
+flare_zh_21ccks
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain3/PhoGpt,tokenizer=/gemini/pretrain3/PhoGpt,use_fast=True,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 100
+|     Task      |Version|   Metric    | Value |   |Stderr|
+|---------------|------:|-------------|------:|---|-----:|
+|flare_zh_21ccks|      1|precision    | 0.0000|   |      |
+|               |       |recall       | 0.0000|   |      |
+|               |       |f1           | 0.0000|   |      |
+
+flare_zh_22ccks
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain3/PhoGpt,tokenizer=/gemini/pretrain3/PhoGpt,use_fast=True,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 20
+|     Task      |Version| Metric  |Value |   |Stderr|
+|---------------|------:|---------|-----:|---|------|
+|flare_zh_22ccks|      1|precision|0.0006|   |      |
+|               |       |recall   |0.0048|   |      |
+|               |       |f1       |0.0010|   |      |
+
+flare_zh_qa
+|flare_zh_qa    |      1|acc          | 0.0000|±  |     0|
+
+flare_zh_ner
+|flare_zh_ner   |      1|entity_f1    | 0.0000|   |      |
+
+flare_zh_na
+|flare_zh_na    |      1|rouge1       | 0.1170|   |      |
+|               |       |rouge2       | 0.0360|   |      |
+|               |       |rougeL       | 0.1153|   |      |
+|               |       |bert_score_f1| 0.6245|   |      |
+|               |       |bart_score   |-3.7889|   |      |
+
+flare_zh_acl
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain3/PhoGpt,tokenizer=/gemini/pretrain3/PhoGpt,use_fast=True,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 100
+|      Task      |Version| Metric |Value |   |Stderr|
+|----------------|------:|--------|-----:|---|-----:|
+|flare_zh_acl    |      1|acc     |0.6027|±  |0.0217|
+|                |       |missing |0.0000|±  |0.0000|
+|                |       |f1      |0.4942|   |      |
+|                |       |macro_f1|0.4391|   |      |
+|                |       |mcc     |0.0972|   |      |
+flare_zh_bigdata
+|flare_zh_bigdata|      1|acc     |0.6855|±  |0.0369|
+|                |       |missing |0.0000|±  |0.0000|
+|                |       |f1      |0.5576|   |      |
+|                |       |macro_f1|0.4067|   |      |
+|                |       |mcc     |0.0000|   |      |
+
+
+flare_zh_cikm
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain3/PhoGpt,tokenizer=/gemini/pretrain3/PhoGpt,use_fast=True,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 100
+|    Task     |Version| Metric |Value |   |Stderr|
+|-------------|------:|--------|-----:|---|-----:|
+|flare_zh_cikm|      1|acc     |0.3721|±  |0.0524|
+|             |       |missing |0.0000|±  |0.0000|
+|             |       |f1      |0.2018|   |      |
+|             |       |macro_f1|0.2712|   |      |
+|             |       |mcc     |0.0000|   |      |
+
+flare_zh_fpb
+|flare_zh_fpb |      1|acc     |0.0701|±  |0.0082|
+|             |       |missing |0.7557|±  |0.0138|
+|             |       |f1      |0.0762|   |      |
+|             |       |macro_f1|0.0889|   |      |
+
+
+flare_zh_fiqasa
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain3/PhoGpt,tokenizer=/gemini/pretrain3/PhoGpt,use_fast=True,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 100
+|       Task       |Version| Metric |Value |   |Stderr|
+|------------------|------:|--------|-----:|---|-----:|
+|flare_zh_fiqasa   |      1|acc     |0.0172|±  |0.0085|
+|                  |       |missing |0.9571|±  |0.0133|
+|                  |       |f1      |0.0331|   |      |
+|                  |       |macro_f1|0.0224|   |      |
+
+flare_zh_finqa
+|flare_zh_finqa    |      1|acc     |0.0000|±  |0.0000|
+
+flare_zh_convfinqa
+|flare_zh_convfinqa|      1|acc     |0.0000|±  |0.0000|
+
+flare_zh_headlines
+|flare_zh_headlines|      1|avg_f1  |0.5000|   |      |
+
+flare_fiqasa
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain3/PhoGpt,tokenizer=/gemini/pretrain3/PhoGpt,use_fast=True,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 100
+|    Task    |Version| Metric |Value |   |Stderr|
+|------------|------:|--------|-----:|---|-----:|
+|flare_fiqasa|      1|acc     |0.1489|±  |0.0233|
+|            |       |missing |0.6681|±  |0.0308|
+|            |       |f1      |0.2057|   |      |
+|            |       |macro_f1|0.1624|   |      |
+
+flare_fpb
+|flare_fpb   |      1|acc     |0.0228|±  |0.0025|
+|            |       |missing |0.9551|±  |0.0034|
+|            |       |f1      |0.0425|   |      |
+|            |       |macro_f1|0.0416|   |      |
+
+
+flare_fomc
+|flare_fomc  |      1|acc     |0.0222|±  |0.0066|
+|            |       |missing |0.9435|±  |0.0104|
+|            |       |f1      |0.0405|   |      |
+|            |       |macro_f1|0.0401|   |      |
+
+
+flare_finqa
+|flare_finqa |      1|acc     |0.0000|±  |0.0000|
+
+
+flare_convfinqa
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain3/PhoGpt,tokenizer=/gemini/pretrain3/PhoGpt,use_fast=True,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 100
+|     Task      |Version|Metric|Value|   |Stderr|
+|---------------|------:|------|----:|---|-----:|
+|flare_convfinqa|      1|acc   |    0|±  |     0|
+
+flare_headlines
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain3/PhoGpt,tokenizer=/gemini/pretrain3/PhoGpt,use_fast=True,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 100
+|      Task      |Version| Metric  |Value |   |Stderr|
+|----------------|------:|---------|-----:|---|-----:|
+|flare_headlines |      1|avg_f1   |0.5995|   |      |
+flare_ner
+|flare_ner       |      1|entity_f1|0.0000|   |      |
+
+flare_finer_ord
+|flare_finer_ord |      1|entity_f1|0.0000|   |      |
+|                |       |f1       |0.0000|   |      |
+
+flare_australian
+|flare_australian|      1|acc      |0.4317|±  |0.0422|
+|                |       |missing  |0.0000|±  |0.0000|
+|                |       |f1       |0.2603|   |      |
+|                |       |macro_f1 |0.3015|   |      |
+|                |       |mcc      |0.0000|   |      |
+
+
+flare_german
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain3/PhoGpt,tokenizer=/gemini/pretrain3/PhoGpt,use_fast=True,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 100
+|      Task      |Version| Metric | Value |   |Stderr|
+|----------------|------:|--------|------:|---|-----:|
+|flare_german    |      1|acc     | 0.6600|±  |0.0336|
+|                |       |missing | 0.0000|±  |0.0000|
+|                |       |f1      | 0.5248|   |      |
+|                |       |macro_f1| 0.3976|   |      |
+|                |       |mcc     | 0.0000|   |      |
+
+flare_ectsum
+
+flare_edtsum
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain3/PhoGpt,tokenizer=/gemini/pretrain3/PhoGpt,use_fast=True,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 4
+|    Task    |Version|   Metric    | Value |   |Stderr|
+|------------|------:|-------------|------:|---|------|
+|flare_edtsum|      1|rouge1       | 0.0719|   |      |
+|            |       |rouge2       | 0.0289|   |      |
+|            |       |rougeL       | 0.0580|   |      |
+|            |       |bert_score_f1| 0.3040|   |      |
+|            |       |bart_score   |-4.7762|   |      |
+flare_sm_acl 
+|flare_sm_acl    |      1|acc     | 0.4879|±  |0.0082|
+|                |       |missing | 0.0000|±  |0.0000|
+|                |       |f1      | 0.3565|   |      |
+|                |       |macro_f1| 0.3638|   |      |
+|                |       |mcc     |-0.0018|   |      |
+
+
+flare_sm_bigdata
+|flare_sm_bigdata|      1|acc     | 0.4647|±  |0.0130|
+|                |       |missing | 0.0000|±  |0.0000|
+|                |       |f1      | 0.4022|   |      |
+|                |       |macro_f1| 0.4192|   |      |
+|                |       |mcc     |-0.0015|   |      |
+
+
+flare_sm_cikm
+|flare_sm_cikm   |      1|acc     | 0.4217|±  |0.0146|
+|                |       |missing | 0.0000|±  |0.0000|
+|                |       |f1      | 0.2562|   |      |
+|                |       |macro_f1| 0.3028|   |      |
+|                |       |mcc     | 0.0212|   |      |
+

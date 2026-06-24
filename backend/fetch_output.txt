@@ -1,0 +1,151 @@
+
+Fetching logos for 28 models...
+
+Model: Baichuan-7B
+  Trying: https://hf-mirror.com/baichuan-inc/Baichuan-7B
+    [OK] Found logo: https://cdn-avatars.hf-mirror.com/v1/production/uploads/640dd3e0c364a086c6322ad2/acwcllU0PQz4Bg3gchhYo.png
+Model: Baichuan2-7B-base
+  Trying: https://hf-mirror.com/baichuan-inc/Baichuan2-7B-base
+    [OK] Found logo: https://cdn-avatars.hf-mirror.com/v1/production/uploads/640dd3e0c364a086c6322ad2/acwcllU0PQz4Bg3gchhYo.png
+Model: Bloomz-7b1
+  Trying: https://hf-mirror.com/bigscience/Bloomz-7b1
+    [OK] Found logo: https://cdn-avatars.hf-mirror.com/v1/production/uploads/1634806038075-5df7e9e5da6d0311fd3d53f9.png
+Model: CFGPT1-sft-7B-Full
+  Trying: https://hf-mirror.com/WisdomShell/CFGPT1-sft-7B-Full
+    [FAIL] No logo found for any org candidate
+Model: ChatGLM2
+  Trying: https://hf-mirror.com/THUDM/ChatGLM2
+  Trying: https://hf-mirror.com/thudm/ChatGLM2
+    [FAIL] No logo found for any org candidate
+Model: DISC-FinLLM-13B
+  Trying: https://hf-mirror.com/DISC/DISC-FinLLM-13B
+  Trying: https://hf-mirror.com/disc-finllm/DISC-FinLLM-13B
+    [FAIL] No logo found for any org candidate
+Model: FinMA-7B
+  Trying: https://hf-mirror.com/FinMA/FinMA-7B
+  Trying: https://hf-mirror.com/finma/FinMA-7B
+    [FAIL] No logo found for any org candidate
+Model: InternLM-7B
+  Trying: https://hf-mirror.com/internlm/InternLM-7B
+    [OK] Found logo: https://cdn-avatars.hf-mirror.com/v1/production/uploads/6432683407bad11484a68457/Q3Y0dL79GcsnaBCGRMooZ.png
+Model: LLaMa2-7B
+  Trying: https://hf-mirror.com/meta-llama/LLaMa2-7B
+  Trying: https://hf-mirror.com/meta/LLaMa2-7B
+  Trying: https://hf-mirror.com/Meta/LLaMa2-7B
+    [FAIL] No logo found for any org candidate
+Model: Qwen-7B
+  Trying: https://hf-mirror.com/Qwen/Qwen-7B
+    [OK] Found logo: https://cdn-avatars.hf-mirror.com/v1/production/uploads/620760a26e3b7210c2ff1943/-s1gyJfvbE1RgO5iBeNOi.png
+Model: deepseek-v3
+  Trying: https://hf-mirror.com/deepseek-ai/deepseek-v3
+    [OK] Found logo: https://cdn-avatars.hf-mirror.com/v1/production/uploads/6538815d1bdb3c40db94fbfa/xMBly9PUMphrFVMxLX4kq.png
+Model: gpt-4o-mini
+  Trying: https://hf-mirror.com/gpt-4o-mini/gpt-4o-mini
+  Trying: https://hf-mirror.com/gpt-4o-mini/gpt-4o-mini
+  Trying: https://hf-mirror.com/GPT-4O-MINI/gpt-4o-mini
+    [FAIL] No logo found for any org candidate
+Model: Llama3-8B
+  Trying: https://hf-mirror.com/meta-llama/Llama3-8B
+  Trying: https://hf-mirror.com/meta/Llama3-8B
+  Trying: https://hf-mirror.com/Meta/Llama3-8B
+    [FAIL] No logo found for any org candidate
+Model: google-gemma
+  Trying: https://hf-mirror.com/google-gemma/google-gemma
+  Trying: https://hf-mirror.com/google-gemma/google-gemma
+  Trying: https://hf-mirror.com/GOOGLE-GEMMA/google-gemma
+    [FAIL] No logo found for any org candidate
+Model: Llama2-7b-hf
+  Trying: https://hf-mirror.com/meta-llama/Llama2-7b-hf
+  Trying: https://hf-mirror.com/meta/Llama2-7b-hf
+  Trying: https://hf-mirror.com/Meta/Llama2-7b-hf
+    [FAIL] No logo found for any org candidate
+Model: ChatGPT-3.5
+  Trying: https://hf-mirror.com/ChatGPT-3.5/ChatGPT-3.5
+  Trying: https://hf-mirror.com/chatgpt-3.5/ChatGPT-3.5
+  Trying: https://hf-mirror.com/CHATGPT-3.5/ChatGPT-3.5
+    [FAIL] No logo found for any org candidate
+Model: deepseek
+  Trying: https://hf-mirror.com/deepseek-ai/deepseek
+  Trying: https://hf-mirror.com/deepseek/deepseek
+  Trying: https://hf-mirror.com/DeepSeek/deepseek
+    [FAIL] No logo found for any org candidate
+Model: Qwen2-7b
+  Trying: https://hf-mirror.com/Qwen/Qwen2-7b
+    [OK] Found logo: https://cdn-avatars.hf-mirror.com/v1/production/uploads/620760a26e3b7210c2ff1943/-s1gyJfvbE1RgO5iBeNOi.png
+Model: ChatGLM3
+  Trying: https://hf-mirror.com/THUDM/ChatGLM3
+  Trying: https://hf-mirror.com/thudm/ChatGLM3
+    [FAIL] No logo found for any org candidate
+Model: SeaLLM-7B-v2
+  Trying: https://hf-mirror.com/SeaLLM-7B-v2/SeaLLM-7B-v2
+  Trying: https://hf-mirror.com/seallm-7b-v2/SeaLLM-7B-v2
+  Trying: https://hf-mirror.com/SEALLM-7B-V2/SeaLLM-7B-v2
+    [FAIL] No logo found for any org candidate
+Model: polylm-13b
+  Trying: https://hf-mirror.com/polylm/polylm-13b
+  Trying: https://hf-mirror.com/polyAI/polylm-13b
+    [FAIL] No logo found for any org candidate
+Model: phoGPT
+  Trying: https://hf-mirror.com/vinai/phoGPT
+  Trying: https://hf-mirror.com/VinAI/phoGPT
+    [FAIL] No logo found for any org candidate
+Model: SeaLLM-7B-v2.5
+  Trying: https://hf-mirror.com/SeaLLM-7B-v2.5/SeaLLM-7B-v2.5
+  Trying: https://hf-mirror.com/seallm-7b-v2.5/SeaLLM-7B-v2.5
+  Trying: https://hf-mirror.com/SEALLM-7B-V2.5/SeaLLM-7B-v2.5
+    [FAIL] No logo found for any org candidate
+Model: SeaLLM-7B-v3
+  Trying: https://hf-mirror.com/SeaLLM-7B-v3/SeaLLM-7B-v3
+  Trying: https://hf-mirror.com/seallm-7b-v3/SeaLLM-7B-v3
+  Trying: https://hf-mirror.com/SEALLM-7B-V3/SeaLLM-7B-v3
+    [FAIL] No logo found for any org candidate
+Model: typhoon-7B
+  Trying: https://hf-mirror.com/scb10x/typhoon-7B
+    [OK] Found logo: https://cdn-avatars.hf-mirror.com/v1/production/uploads/679c6a57a3d5c3ba94fb1289/13sACxi2PL23wCeKHzwrF.jpeg
+Model: google-gamma
+  Trying: https://hf-mirror.com/google-gamma/google-gamma
+  Trying: https://hf-mirror.com/google-gamma/google-gamma
+  Trying: https://hf-mirror.com/GOOGLE-GAMMA/google-gamma
+    [FAIL] No logo found for any org candidate
+Model: GPT-4o
+  Trying: https://hf-mirror.com/GPT-4o/GPT-4o
+  Trying: https://hf-mirror.com/gpt-4o/GPT-4o
+  Trying: https://hf-mirror.com/GPT-4O/GPT-4o
+    [FAIL] No logo found for any org candidate
+Model: LLaMa2-Chat
+  Trying: https://hf-mirror.com/meta-llama/LLaMa2-Chat
+  Trying: https://hf-mirror.com/meta/LLaMa2-Chat
+  Trying: https://hf-mirror.com/Meta/LLaMa2-Chat
+    [FAIL] No logo found for any org candidate
+
+
+=== PYTHON DICT FOR HARDCODING ===
+
+    "Baichuan-7B": "https://cdn-avatars.hf-mirror.com/v1/production/uploads/640dd3e0c364a086c6322ad2/acwcllU0PQz4Bg3gchhYo.png",
+    "Baichuan2-7B-base": "https://cdn-avatars.hf-mirror.com/v1/production/uploads/640dd3e0c364a086c6322ad2/acwcllU0PQz4Bg3gchhYo.png",
+    "Bloomz-7b1": "https://cdn-avatars.hf-mirror.com/v1/production/uploads/1634806038075-5df7e9e5da6d0311fd3d53f9.png",
+    # "CFGPT1-sft-7B-Full": None,  # Not found
+    # "ChatGLM2": None,  # Not found
+    # "ChatGLM3": None,  # Not found
+    # "ChatGPT-3.5": None,  # Not found
+    # "DISC-FinLLM-13B": None,  # Not found
+    # "FinMA-7B": None,  # Not found
+    # "GPT-4o": None,  # Not found
+    "InternLM-7B": "https://cdn-avatars.hf-mirror.com/v1/production/uploads/6432683407bad11484a68457/Q3Y0dL79GcsnaBCGRMooZ.png",
+    # "LLaMa2-7B": None,  # Not found
+    # "LLaMa2-Chat": None,  # Not found
+    # "Llama2-7b-hf": None,  # Not found
+    # "Llama3-8B": None,  # Not found
+    "Qwen-7B": "https://cdn-avatars.hf-mirror.com/v1/production/uploads/620760a26e3b7210c2ff1943/-s1gyJfvbE1RgO5iBeNOi.png",
+    "Qwen2-7b": "https://cdn-avatars.hf-mirror.com/v1/production/uploads/620760a26e3b7210c2ff1943/-s1gyJfvbE1RgO5iBeNOi.png",
+    # "SeaLLM-7B-v2": None,  # Not found
+    # "SeaLLM-7B-v2.5": None,  # Not found
+    # "SeaLLM-7B-v3": None,  # Not found
+    # "deepseek": None,  # Not found
+    "deepseek-v3": "https://cdn-avatars.hf-mirror.com/v1/production/uploads/6538815d1bdb3c40db94fbfa/xMBly9PUMphrFVMxLX4kq.png",
+    # "google-gamma": None,  # Not found
+    # "google-gemma": None,  # Not found
+    # "gpt-4o-mini": None,  # Not found
+    # "phoGPT": None,  # Not found
+    # "polylm-13b": None,  # Not found
+    "typhoon-7B": "https://cdn-avatars.hf-mirror.com/v1/production/uploads/679c6a57a3d5c3ba94fb1289/13sACxi2PL23wCeKHzwrF.jpeg",

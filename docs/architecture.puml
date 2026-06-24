@@ -1,0 +1,46 @@
+@startuml
+title CroFinben 系统分层架构 (Component Diagram)
+skinparam componentStyle rectangle
+
+package "前端展示层 (Vue)" {
+  [Web UI] as UI
+}
+
+package "接口层 (API 网关)" {
+  [API Gateway] as APIGW
+}
+
+package "业务服务层" {
+  [data_service] as DataService
+  [json_query_service] as JSONQuery
+  [task_config_service] as TaskConfig
+}
+
+package "数据资源层" {
+  [Results CSV / 汇总文件] as ResultsCSV
+  [Model Result JSON 目录] as ModelJSON
+  [数据库（MySQL）] as MySQLDB
+}
+
+UI --> APIGW : HTTP/REST
+APIGW --> DataService : 排行榜请求
+APIGW --> JSONQuery : 跨模型查询请求
+APIGW --> TaskConfig : 任务/指标管理
+
+DataService --> ResultsCSV : 读取 / 解析
+DataService --> ModelJSON : 聚合指标 / 计算
+DataService --> MySQLDB : 写入排行榜缓存
+
+JSONQuery --> ModelJSON : 样本级检索
+JSONQuery --> MySQLDB : 查询索引/元数据
+
+TaskConfig --> MySQLDB : 读取/更新任务配置
+
+note bottom
+  关键特点：
+  - 前后端分离，接口层解耦渲染与数据实现
+  - data_service 聚焦汇总与聚合，json_query_service 聚焦样本级检索
+  - 数据资源层同时支持快速汇总与样本级回溯
+end note
+
+@enduml

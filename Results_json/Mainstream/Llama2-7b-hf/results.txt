@@ -1,0 +1,331 @@
+Llama2-7b-hf
+flare_zh_afqmc 
+4316
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/llama2-7b-chat-hf,tokenizer=/gemini/pretrain/llama2-7b-chat-hf,use_fast=False,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 200
+|     Task     |Version| Metric |Value |   |Stderr|
+|--------------|------:|--------|-----:|---|-----:|
+|flare_zh_afqmc|      1|acc     |0.2713|±  |0.0068|
+|              |       |missing |0.6152|±  |0.0074|
+|              |       |f1      |0.3525|   |      |
+|              |       |macro_f1|0.2615|   |      |
+
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/llama2-7b-chat-hf,tokenizer=/gemini/pretrain/llama2-7b-chat-hf,use_fast=False,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|     Task     |Version| Metric |Value |   |Stderr|
+|--------------|------:|--------|-----:|---|-----:|
+|flare_zh_afqmc|      1|acc     |0.2722|±  |0.0068|
+|              |       |missing |0.6142|±  |0.0074|
+|              |       |f1      |0.3533|   |      |
+|              |       |macro_f1|0.2621|   |      |
+flare_zh_corpus 
+10000
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/llama2-7b-chat-hf,tokenizer=/gemini/pretrain/llama2-7b-chat-hf,use_fast=False,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|     Task      |Version| Metric |Value |   |Stderr|
+|---------------|------:|--------|-----:|---|-----:|
+|flare_zh_corpus|      1|acc     |0.4977|±  |0.0050|
+|               |       |missing |0.0025|±  |0.0005|
+|               |       |f1      |0.3434|   |      |
+|               |       |macro_f1|0.3434|   |      |
+
+flare_zh_fe 
+2020
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/llama2-7b-chat-hf,tokenizer=/gemini/pretrain/llama2-7b-chat-hf,use_fast=False,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|   Task    |Version| Metric |Value |   |Stderr|
+|-----------|------:|--------|-----:|---|-----:|
+|flare_zh_fe|      1|acc     |0.4812|±  |0.0111|
+|           |       |missing |0.0050|±  |0.0016|
+|           |       |f1      |0.3779|   |      |
+|           |       |macro_f1|0.3291|   |      |
+flare_zh_fineval 
+222
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/llama2-7b-chat-hf,tokenizer=/gemini/pretrain/llama2-7b-chat-hf,use_fast=False,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|      Task      |Version| Metric |Value |   |Stderr|
+|----------------|------:|--------|-----:|---|-----:|
+|flare_zh_fineval|      1|acc     |0.2432|±  |0.0289|
+|                |       |missing |0.0000|±  |0.0000|
+|                |       |f1      |0.0959|   |      |
+|                |       |macro_f1|0.0985|   |      |
+flare_zh_nl 
+884
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/llama2-7b-chat-hf,tokenizer=/gemini/pretrain/llama2-7b-chat-hf,use_fast=False,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|   Task    |Version| Metric |Value |   |Stderr|
+|-----------|------:|--------|-----:|---|-----:|
+|flare_zh_nl|      1|acc     |0.3394|±  |0.0159|
+|           |       |missing |0.0520|±  |0.0075|
+|           |       |f1      |0.2998|   |      |
+|           |       |macro_f1|0.2233|   |      |
+
+flare_zh_nl2
+884
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/llama2-7b-chat-hf,tokenizer=/gemini/pretrain/llama2-7b-chat-hf,use_fast=False,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|    Task    |Version| Metric |Value |   |Stderr|
+|------------|------:|--------|-----:|---|-----:|
+|flare_zh_nl2|      1|acc     |0.0679|±  |0.0085|
+|            |       |missing |0.2568|±  |0.0147|
+|            |       |f1      |0.0973|   |      |
+|            |       |macro_f1|0.0098|   |      |
+
+flare_zh_nsp
+500
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/llama2-7b-chat-hf,tokenizer=/gemini/pretrain/llama2-7b-chat-hf,use_fast=False,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|    Task    |Version| Metric |Value |   |Stderr|
+|------------|------:|--------|-----:|---|-----:|
+|flare_zh_nsp|      1|acc     |0.5200|±  |0.0224|
+|            |       |missing |0.0080|±  |0.0040|
+|            |       |f1      |0.3689|   |      |
+|            |       |macro_f1|0.3572|   |      |
+
+flare_zh_re
+1489
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/llama2-7b-chat-hf,tokenizer=/gemini/pretrain/llama2-7b-chat-hf,use_fast=False,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|   Task    |Version| Metric |Value |   |Stderr|
+|-----------|------:|--------|-----:|---|-----:|
+|flare_zh_re|      1|acc     |0.0510|±  |0.0057|
+|           |       |missing |0.0060|±  |0.0020|
+|           |       |f1      |0.0372|   |      |
+|           |       |macro_f1|0.0228|   |      |
+
+flare_zh_stocka
+1477
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/llama2-7b-chat-hf,tokenizer=/gemini/pretrain/llama2-7b-chat-hf,use_fast=False,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|     Task      |Version| Metric |Value |   |Stderr|
+|---------------|------:|--------|-----:|---|-----:|
+|flare_zh_stocka|      1|acc     |0.1930|±  |0.0103|
+|               |       |missing |0.4381|±  |0.0129|
+|               |       |f1      |0.1549|   |      |
+|               |       |macro_f1|0.1564|   |      |
+flare_zh_stockb
+1962
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/llama2-7b-chat-hf,tokenizer=/gemini/pretrain/llama2-7b-chat-hf,use_fast=False,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|     Task      |Version| Metric |Value |   |Stderr|
+|---------------|------:|--------|-----:|---|-----:|
+|flare_zh_stockb|      1|acc     |0.2788|±  |0.0101|
+|               |       |missing |0.4373|±  |0.0112|
+|               |       |f1      |0.3138|   |      |
+|               |       |macro_f1|0.2420|   |      |
+
+flare_zh_19ccks
+2936
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/llama2-7b-chat-hf,tokenizer=/gemini/pretrain/llama2-7b-chat-hf,use_fast=False,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|     Task      |Version| Metric  |Value |   |Stderr|
+|---------------|------:|---------|-----:|---|------|
+|flare_zh_19ccks|      1|precision|0.0019|   |      |
+|               |       |recall   |0.0204|   |      |
+|               |       |f1       |0.0035|   |      |
+flare_zh_20ccks
+9159
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/llama2-7b-chat-hf,tokenizer=/gemini/pretrain/llama2-7b-chat-hf,use_fast=False,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|     Task      |Version| Metric  |Value |   |Stderr|
+|---------------|------:|---------|-----:|---|------|
+|flare_zh_20ccks|      1|precision|0.0014|   |      |
+|               |       |recall   |0.0292|   |      |
+|               |       |f1       |0.0027|   |      |
+flare_zh_21ccks
+1400
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/llama2-7b-chat-hf,tokenizer=/gemini/pretrain/llama2-7b-chat-hf,use_fast=False,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|     Task      |Version| Metric  |Value |   |Stderr|
+|---------------|------:|---------|-----:|---|------|
+|flare_zh_21ccks|      1|precision|0.0000|   |      |
+|               |       |recall   |0.0000|   |      |
+|               |       |f1       |0.0000|   |      |
+flare_zh_22ccks
+11829
+|flare_zh_22ccks|      1|precision|0.0004|   |      |
+|               |       |recall   |0.0063|   |      |
+|               |       |f1       |0.0007|   |      |
+
+flare_zh_qa
+hf-causal-vllm
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/llama2-7b-chat-hf,tokenizer=/gemini/pretrain/llama2-7b-chat-hf,use_fast=False,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|   Task    |Version|Metric|Value |   |Stderr|
+|-----------|------:|------|-----:|---|-----:|
+|flare_zh_qa|      1|acc   |0.0004|±  |0.0004|
+flare_zh_ner
+337
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/llama2-7b-chat-hf,tokenizer=/gemini/pretrain/llama2-7b-chat-hf,use_fast=False,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|    Task    |Version| Metric  |Value |   |Stderr|
+|------------|------:|---------|-----:|---|------|
+|flare_zh_ner|      1|entity_f1|0.0071|   |      |
+flare_zh_na
+hf-causal-vllm
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/llama2-7b-chat-hf,tokenizer=/gemini/pretrain/llama2-7b-chat-hf,use_fast=False,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|   Task    |Version|   Metric    | Value |   |Stderr|
+|-----------|------:|-------------|------:|---|------|
+|flare_zh_na|      1|rouge1       | 0.0793|   |      |
+|           |       |rouge2       | 0.0272|   |      |
+|           |       |rougeL       | 0.0776|   |      |
+|           |       |bert_score_f1| 0.6555|   |      |
+|           |       |bart_score   |-4.2159|   |      |
+flare_zh_acl
+hf-causal-vllm
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/llama2-7b-chat-hf,tokenizer=/gemini/pretrain/llama2-7b-chat-hf,use_fast=False,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|    Task    |Version| Metric |Value |   |Stderr|
+|------------|------:|--------|-----:|---|-----:|
+|flare_zh_acl|      1|acc     |0.4325|±  |0.0219|
+|            |       |missing |0.0000|±  |0.0000|
+|            |       |f1      |0.3220|   |      |
+|            |       |macro_f1|0.3609|   |      |
+|            |       |mcc     |0.0386|   |      |
+flare_zh_bigdata
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/llama2-7b-chat-hf,tokenizer=/gemini/pretrain/llama2-7b-chat-hf,use_fast=False,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|      Task      |Version| Metric | Value |   |Stderr|
+|----------------|------:|--------|------:|---|-----:|
+|flare_zh_bigdata|      1|acc     | 0.4088|±  |0.0391|
+|                |       |missing | 0.0000|±  |0.0000|
+|                |       |f1      | 0.3782|   |      |
+|                |       |macro_f1| 0.4020|   |      |
+|                |       |mcc     | 0.0460|   |      |
+flare_zh_cikm
+hf-causal-vllm
+|flare_zh_cikm   |      1|acc     | 0.4884|±  |0.0542|
+|                |       |missing | 0.0000|±  |0.0000|
+|                |       |f1      | 0.4805|   |      |
+|                |       |macro_f1| 0.4369|   |      |
+|                |       |mcc     |-0.1242|   |      |
+
+flare_zh_fpb
+hf-causal-vllm
+|flare_zh_fpb   |      1|acc     |0.2320|±  |0.0136|
+|               |       |missing |0.1567|±  |0.0117|
+|               |       |f1      |0.1207|   |      |
+|               |       |macro_f1|0.1384|   |      |
+
+flare_zh_fiqasa
+hf-causal-vllm
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/llama2-7b-chat-hf,tokenizer=/gemini/pretrain/llama2-7b-chat-hf,use_fast=False,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|     Task      |Version| Metric |Value |   |Stderr|
+|---------------|------:|--------|-----:|---|-----:|
+|flare_zh_fiqasa|      1|acc     |0.4635|±  |0.0327|
+|               |       |missing |0.0429|±  |0.0133|
+|               |       |f1      |0.4461|   |      |
+|               |       |macro_f1|0.3035|   |      |
+flare_zh_finqa
+hf-causal-vllm
+|flare_zh_finqa    |      1|acc   |    0|±  |     0|
+flare_zh_convfinqa
+hf-causal-vllm
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/llama2-7b-chat-hf,tokenizer=/gemini/pretrain/llama2-7b-chat-hf,use_fast=False,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|       Task       |Version|Metric|Value|   |Stderr|
+|------------------|------:|------|----:|---|-----:|
+|flare_zh_convfinqa|      1|acc   |    0|±  |     0|
+
+flare_zh_headlines
+hf-causal-vllm
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/llama2-7b-chat-hf,tokenizer=/gemini/pretrain/llama2-7b-chat-hf,use_fast=False,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|       Task       |Version|Metric|Value |   |Stderr|
+|------------------|------:|------|-----:|---|------|
+|flare_zh_headlines|      1|avg_f1|0.5443|   |      |
+flare_fiqasa
+235
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/llama2-7b-chat-hf,tokenizer=/gemini/pretrain/llama2-7b-chat-hf,use_fast=False,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|    Task    |Version| Metric |Value |   |Stderr|
+|------------|------:|--------|-----:|---|-----:|
+|flare_fiqasa|      1|acc     |0.7702|±  |0.0275|
+|            |       |missing |0.0000|±  |0.0000|
+|            |       |f1      |0.7584|   |      |
+|            |       |macro_f1|0.5515|   |      |
+
+flare_fpb
+3720
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/llama2-7b-chat-hf,tokenizer=/gemini/pretrain/llama2-7b-chat-hf,use_fast=False,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|  Task   |Version| Metric |Value |   |Stderr|
+|---------|------:|--------|-----:|---|-----:|
+|flare_fpb|      1|acc     |0.4376|±  |0.0081|
+|         |       |missing |0.1468|±  |0.0058|
+|         |       |f1      |0.3533|   |      |
+|         |       |macro_f1|0.3459|   |      |
+
+flare_fomc
+496
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/llama2-7b-chat-hf,tokenizer=/gemini/pretrain/llama2-7b-chat-hf,use_fast=False,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|   Task   |Version| Metric |Value |   |Stderr|
+|----------|------:|--------|-----:|---|-----:|
+|flare_fomc|      1|acc     |0.4940|±  |0.0225|
+|          |       |missing |0.0000|±  |0.0000|
+|          |       |f1      |0.3524|   |      |
+|          |       |macro_f1|0.2567|   |      |
+
+flare_finqa
+hf-causal-vllm
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/llama2-7b-chat-hf,tokenizer=/gemini/pretrain/llama2-7b-chat-hf,use_fast=False,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|   Task    |Version|Metric|Value|   |Stderr|
+|-----------|------:|------|----:|---|-----:|
+|flare_finqa|      1|acc   |    0|±  |     0|
+flare_convfinqa    4H
+hf-causal-vllm
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain3/llama2-7b-chat-hf,tokenizer=/gemini/pretrain3/llama2-7b-chat-hf,use_fast=False,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 200
+|     Task      |Version|Metric|Value|   |Stderr|
+|---------------|------:|------|----:|---|-----:|
+|flare_convfinqa|      1|acc   |    0|±  |     0|
+flare_headlines
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/llama2-7b-chat-hf,tokenizer=/gemini/pretrain/llama2-7b-chat-hf,use_fast=False,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|     Task      |Version|Metric|Value |   |Stderr|
+|---------------|------:|------|-----:|---|------|
+|flare_headlines|      1|avg_f1|0.5995|   |      |
+flare_ner
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/llama2-7b-chat-hf,tokenizer=/gemini/pretrain/llama2-7b-chat-hf,use_fast=False,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|  Task   |Version| Metric  |Value |   |Stderr|
+|---------|------:|---------|-----:|---|------|
+|flare_ner|      1|entity_f1|0.1777|   |      |
+flare_finer_ord   40min
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain3/llama2-7b-chat-hf,tokenizer=/gemini/pretrain3/llama2-7b-chat-hf,use_fast=False,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 200
+|     Task      |Version| Metric  |Value |   |Stderr|
+|---------------|------:|---------|-----:|---|------|
+|flare_finer_ord|      1|entity_f1|0.0207|   |      |
+|               |       |f1       |0.0312|   |      |
+flare_australian
+139
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/llama2-7b-chat-hf,tokenizer=/gemini/pretrain/llama2-7b-chat-hf,use_fast=False,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|      Task      |Version| Metric |Value |   |Stderr|
+|----------------|------:|--------|-----:|---|-----:|
+|flare_australian|      1|acc     |0.4317|±  |0.0422|
+|                |       |missing |0.0000|±  |0.0000|
+|                |       |f1      |0.2603|   |      |
+|                |       |macro_f1|0.3015|   |      |
+|                |       |mcc     |0.0000|   |      |
+flare_german
+200
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/llama2-7b-chat-hf,tokenizer=/gemini/pretrain/llama2-7b-chat-hf,use_fast=False,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|    Task    |Version| Metric |Value |   |Stderr|
+|------------|------:|--------|-----:|---|-----:|
+|flare_german|      1|acc     |0.6000|±  |0.0347|
+|            |       |missing |0.0000|±  |0.0000|
+|            |       |f1      |0.5893|   |      |
+|            |       |macro_f1|0.5325|   |      |
+|            |       |mcc     |0.0696|   |      |
+flare_ectsum
+
+flare_edtsum
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain3/llama2-7b-chat-hf,tokenizer=/gemini/pretrain3/llama2-7b-chat-hf,use_fast=False,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 2
+|    Task    |Version|   Metric    | Value |   |Stderr|
+|------------|------:|-------------|------:|---|------|
+|flare_edtsum|      1|rouge1       | 0.1690|   |      |
+|            |       |rouge2       | 0.0759|   |      |
+|            |       |rougeL       | 0.1317|   |      |
+|            |       |bert_score_f1| 0.3803|   |      |
+|            |       |bart_score   |-3.2378|   |      |
+flare_sm_acl 
+3720
+hf-causal-vllm (use_accelerate=True,pretrained=/gemini/pretrain/llama2-7b-chat-hf,tokenizer=/gemini/pretrain/llama2-7b-chat-hf,use_fast=False,dtype=float16,trust_remote_code=True), limit: None, provide_description: False, num_fewshot: 0, batch_size: 8
+|      Task      |Version| Metric | Value |   |Stderr|
+|----------------|------:|--------|------:|---|-----:|
+|flare_sm_acl    |      1|acc     | 0.5121|±  |0.0082|
+|                |       |missing | 0.0000|±  |0.0000|
+|                |       |f1      | 0.4295|   |      |
+|                |       |macro_f1| 0.4237|   |      |
+|                |       |mcc     | 0.0071|   |      |
+
+flare_sm_bigdata
+1472
+|flare_sm_bigdata|      1|acc     | 0.5408|±  |0.0130|
+|                |       |missing | 0.0000|±  |0.0000|
+|                |       |f1      | 0.5259|   |      |
+|                |       |macro_f1| 0.5139|   |      |
+|                |       |mcc     | 0.0468|   |      |
+
+flare_sm_cikm
+1143
+|flare_sm_cikm   |      1|acc     | 0.5556|±  |0.0147|
+|                |       |missing | 0.0000|±  |0.0000|
+|                |       |f1      | 0.4730|   |      |
+|                |       |macro_f1| 0.4297|   |      |
+|                |       |mcc     |-0.0238|   |      |
